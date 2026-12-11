@@ -1,0 +1,17 @@
+# Alle Dateien, die hier stehen, werden nicht in Git gespeichert.
+
+# Geheimes
+.env
+.env.*
+!.env.sample
+
+# Abhängigkeiten und Build
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+
+# Random
+*.log
+.DS_Store
