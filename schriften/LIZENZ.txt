@@ -1,0 +1,7 @@
+Diese Schriften liegen direkt im Projekt (kein Nachladen von Google nötig):
+
+- Instrument Serif  (Instrument)
+- Geist und Geist Mono  (Vercel / Basement Studio)
+
+Alle drei stehen unter der SIL Open Font License 1.1 und dürfen frei, auch kommerziell,
+auf Webseiten verwendet werden. Bezogen über Fontsource (https://fontsource.org).

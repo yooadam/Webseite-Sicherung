@@ -1,0 +1,9 @@
+{
+  "name": "adam-jo-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal-Branding-Website von Adam J. O.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  // Port 8000 ist deine Webseite. VS Code leitet ihn auf deinen Mac um,
+  // dort erreichst du sie unter http://localhost:8000
+  "remote.portsAttributes": {
+    "8000": {
+      "label": "Meine Webseite",
+      "onAutoForward": "openBrowserOnce",
+      "requireLocalPort": true
+    }
+  }
+}

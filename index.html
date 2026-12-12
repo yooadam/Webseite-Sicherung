@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark" data-accent="lime">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam J. O. – Personal Branding, Strategie &amp; Design</title>
+  <meta name="description" content="Adam J. O. hilft Menschen und Marken, sichtbar und unverwechselbar zu werden – mit Strategie, Design und Storytelling.">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adam J. O. – Personal Branding">
+  <meta property="og:description" content="Strategie, Design und Storytelling für Menschen und Marken mit Haltung.">
+  <link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="schriften/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="schriften/geist-variable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Läuft sofort: setzt gespeicherte Farben, bevor die Seite gezeichnet wird (kein Flackern) -->
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        var a = localStorage.getItem('accent');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+        if (['lime', 'coral', 'violet', 'aqua'].indexOf(a) > -1) r.dataset.accent = a;
+      } catch (e) {}
+      // Sicherheitsnetz: Falls das Skript hängt, wird der Inhalt trotzdem sichtbar
+      setTimeout(function () { r.classList.add('is-ready'); }, 3500);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Icons: einmal hier definiert, überall mit <use href="#i-..."> benutzt -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-u" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0c.7 6.7 5.3 11.3 12 12-6.7.7-11.3 5.3-12 12-.7-6.7-5.3-11.3-12-12C6.7 11.3 11.3 6.7 12 0Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 8V5.5A2.5 2.5 0 0 0 13.5 3h-8A2.5 2.5 0 0 0 3 5.5v8A2.5 2.5 0 0 0 5.5 16H8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-1.8 5.4a2 2 0 0 1-1.2 1.2l-5.4 1.8 1.8-5.4a2 2 0 0 1 1.2-1.2z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7.4 18.6l-4.2 1.2 1.2-4.2z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- Eigener Mauszeiger (nur am Computer mit Maus) -->
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"><span class="cursor__label"></span></span>
+  </div>
+
+
+  <!-- ============================== KOPFZEILE ============================== -->
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="logo" href="#start" aria-label="Adam J. O. – zum Seitenanfang">
+        <span class="logo__mark">AS</span>
+        <span class="logo__name">Adam J. O.</span>
+      </a>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul class="nav__list" data-nav>
+          <li><a href="#ueber-mich">Über mich</a></li>
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#projekte">Projekte</a></li>
+          <li><a href="#stimmen">Stimmen</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Farbwähler: klappt beim Klick auf -->
+        <div class="palette" data-palette>
+          <button class="icon-btn palette__toggle" type="button" aria-expanded="false" aria-controls="palette-options" aria-label="Akzentfarbe wählen" data-palette-toggle>
+            <span class="palette__swatch"></span>
+          </button>
+          <div class="palette__options" id="palette-options" role="radiogroup" aria-label="Akzentfarbe">
+            <button class="palette__dot" type="button" role="radio" aria-checked="true" aria-label="Limette" data-accent-choice="lime" style="--sw: #c8ff3d"></button>
+            <button class="palette__dot" type="button" role="radio" aria-checked="false" aria-label="Koralle" data-accent-choice="coral" style="--sw: #ff6b3d"></button>
+            <button class="palette__dot" type="button" role="radio" aria-checked="false" aria-label="Violett" data-accent-choice="violet" style="--sw: #9b8cff"></button>
+            <button class="palette__dot" type="button" role="radio" aria-checked="false" aria-label="Aqua" data-accent-choice="aqua" style="--sw: #3de6ff"></button>
+          </div>
+        </div>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Zwischen hellem und dunklem Design wechseln">
+          <svg class="icon icon--sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn--primary btn--small header__cta" href="#kontakt" data-magnetic><span class="btn__text">Kontakt</span></a>
+        <button class="icon-btn burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen" data-burger>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menü für Handy und Tablet -->
+  <div class="menu" id="menu" data-menu>
+    <nav aria-label="Mobile Navigation">
+      <ul class="menu__list">
+        <li><a href="#ueber-mich"><span>01</span>Über mich</a></li>
+        <li><a href="#leistungen"><span>02</span>Leistungen</a></li>
+        <li><a href="#projekte"><span>03</span>Projekte</a></li>
+        <li><a href="#stimmen"><span>04</span>Stimmen</a></li>
+        <li><a href="#kontakt"><span>05</span>Kontakt</a></li>
+      </ul>
+    </nav>
+    <p class="menu__foot">hallo@adam-jo.example</p>
+  </div>
+
+
+  <main id="inhalt">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="start" data-hero>
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="status" data-in style="--d: 0">
+          <span class="status__dot"></span>Offen für neue Projekte
+        </p>
+
+        <div class="hero__stage">
+          <h1 class="hero__title">
+            <span class="sr-only">Adam J. O.</span>
+
+            <span class="line" aria-hidden="true">
+              <span class="line__mask"><span class="line__text" data-chars>Adam</span></span>
+              <span class="chip chip--accent" style="--ox: 3rem; --oy: 2%; --r: -7deg; --depth: 24; --dur: 7s"><svg class="icon icon--fill"><use href="#i-star"/></svg>Strategie</span>
+              <span class="chip" style="--ox: 14rem; --oy: 50%; --r: 5deg; --depth: 12; --dur: 9s">Design</span>
+            </span>
+
+            <span class="line line--second" aria-hidden="true">
+              <span class="line__mask"><span class="line__text" data-chars>J. O.</span></span>
+              <span class="chip" style="--ox: 8rem; --oy: 4%; --r: 4deg; --depth: 30; --dur: 8s">Storytelling</span>
+              <span class="chip chip--outline" style="--ox: 17rem; --oy: 60%; --r: -6deg; --depth: 16; --dur: 10s">Speaking</span>
+            </span>
+          </h1>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__copy">
+            <p class="hero__lead" data-in style="--d: 3">
+              <span class="sr-only">Ich mache Menschen und Marken sichtbar, unverwechselbar und unvergesslich.</span>
+              <span aria-hidden="true">Ich mache Menschen und Marken
+                <span class="rotator" data-rotator>
+                  <span class="rotator__item is-active">sichtbar.</span>
+                  <span class="rotator__item">unverwechselbar.</span>
+                  <span class="rotator__item">unvergesslich.</span>
+                  <span class="rotator__item">greifbar.</span>
+                  <span class="rotator__item">gefragt.</span>
+                </span>
+              </span>
+            </p>
+            <p class="hero__sub" data-in style="--d: 4">Strategie, Design und Storytelling für alle, die mehr wollen als einen Lebenslauf.</p>
+          </div>
+
+          <div class="hero__actions" data-in style="--d: 5">
+            <a class="btn btn--primary" href="#projekte" data-magnetic>
+              <span class="btn__text">Projekte ansehen</span>
+              <svg class="icon"><use href="#i-arrow-ur"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#kontakt" data-magnetic>
+              <span class="btn__text">Kontakt aufnehmen</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__meta" data-in style="--d: 6">
+          <span class="scroll-hint">Scrollen</span>
+          <span class="hero__meta-mid">Strategie · Design · Storytelling</span>
+          <span>Berlin · <time data-clock>--:--</time> Uhr</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== LAUFBAND ============================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Markenstrategie</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Webdesign</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item">Storytelling</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Speaking</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item">Beratung</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Content</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Markenstrategie</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Webdesign</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item">Storytelling</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Speaking</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item">Beratung</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+          <span class="marquee__item marquee__item--outline">Content</span><svg class="icon icon--fill marquee__star"><use href="#i-star"/></svg>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ============================== ÜBER MICH ============================== -->
+    <section class="about section" id="ueber-mich">
+      <div class="container">
+        <p class="eyebrow" data-reveal><span class="eyebrow__no">01</span>Über mich</p>
+
+        <div class="about__grid">
+          <div class="about__media" data-reveal>
+            <figure class="portrait" data-tilt="7">
+              <div class="portrait__frame">
+                <!-- ÄNDERN: Leg dein Foto in den Ordner "bilder" und tausche hier den Dateinamen aus -->
+                <img src="bilder/portrait-platzhalter.svg" alt="Portrait von Adam J. O. (Platzhalterbild)" width="600" height="760" loading="lazy">
+              </div>
+              <div class="badge" aria-hidden="true">
+                <svg class="badge__ring" viewBox="0 0 200 200">
+                  <defs><path id="badge-path" d="M100 100m-77 0a77 77 0 1 1 154 0a77 77 0 1 1-154 0"/></defs>
+                  <text><textPath href="#badge-path" textLength="478" lengthAdjust="spacing">PERSONAL BRANDING • ADAM J. O. • STRATEGIE &amp; DESIGN •</textPath></text>
+                </svg>
+                <svg class="icon icon--fill badge__star"><use href="#i-star"/></svg>
+              </div>
+            </figure>
+          </div>
+
+          <div class="about__text">
+            <!-- ÄNDERN: Alle Texte hier sind Platzhalter -->
+            <p class="statement" data-scrub>Ich verbinde Strategie mit Gestaltung. Seit über acht Jahren helfe ich Menschen mit Haltung, ihre Geschichte klar zu erzählen – und dort sichtbar zu werden, wo es zählt.</p>
+
+            <div class="about__cols">
+              <p data-reveal>Angefangen habe ich als Designer in einer kleinen Agentur. Heute begleite ich Gründer, Expertinnen und Teams dabei, eine Marke aufzubauen, die sich echt anfühlt.</p>
+              <p data-reveal style="--d: 1">Mein Anspruch: weniger Lärm, mehr Wirkung. Jede Seite, jeder Text und jedes Bild hat genau eine Aufgabe – dich unverwechselbar zu machen.</p>
+            </div>
+
+            <dl class="stats" data-reveal>
+              <div class="stat"><dt class="stat__label">Jahre Erfahrung</dt><dd class="stat__num" data-count="8" data-suffix="+">8+</dd></div>
+              <div class="stat"><dt class="stat__label">Projekte umgesetzt</dt><dd class="stat__num" data-count="120" data-suffix="+">120+</dd></div>
+              <div class="stat"><dt class="stat__label">Zufriedene Kunden</dt><dd class="stat__num" data-count="40" data-suffix="+">40+</dd></div>
+              <div class="stat"><dt class="stat__label">Community</dt><dd class="stat__num" data-count="15" data-suffix="k">15k</dd></div>
+            </dl>
+
+            <ul class="tags" data-reveal>
+              <li class="tag">Markenstrategie</li>
+              <li class="tag">Positionierung</li>
+              <li class="tag">UX / UI Design</li>
+              <li class="tag">Webentwicklung</li>
+              <li class="tag">Copywriting</li>
+              <li class="tag">Workshops</li>
+              <li class="tag">Keynotes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== LEISTUNGEN ============================== -->
+    <section class="services section" id="leistungen">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__no">02</span>Leistungen</p>
+          <h2 class="h2" data-split>Was ich für dich <em>tun kann.</em></h2>
+        </header>
+
+        <div class="bento">
+          <article class="card card--wide" data-reveal data-spotlight data-tilt="3" style="--d: 0">
+            <div class="card__top">
+              <span class="card__icon"><svg class="icon"><use href="#i-compass"/></svg></span>
+              <span class="card__no">01</span>
+            </div>
+            <div class="card__bottom">
+              <h3 class="card__title">Markenstrategie</h3>
+              <p class="card__text">Wer bist du, wofür stehst du – und warum sollte man dir zuhören? Wir schärfen Positionierung, Tonalität und Botschaft, bis alles zusammenpasst.</p>
+              <ul class="tags tags--small"><li class="tag">Positionierung</li><li class="tag">Tonalität</li><li class="tag">Zielgruppe</li></ul>
+            </div>
+            <span class="orbit" aria-hidden="true"><i></i></span>
+          </article>
+
+          <article class="card card--mid" data-reveal data-spotlight data-tilt="3" style="--d: 1">
+            <div class="card__top">
+              <span class="card__icon"><svg class="icon"><use href="#i-code"/></svg></span>
+              <span class="card__no">02</span>
+            </div>
+            <div class="card__bottom">
+              <h3 class="card__title">Webdesign &amp; Entwicklung</h3>
+              <p class="card__text">Eine Website, die nach dir aussieht und sich so anfühlt – schnell, klar und für jedes Gerät gemacht.</p>
+              <ul class="tags tags--small"><li class="tag">Design</li><li class="tag">Code</li><li class="tag">Performance</li></ul>
+            </div>
+            <span class="gridlines" aria-hidden="true"></span>
+          </article>
+
+          <article class="card" data-reveal data-spotlight data-tilt="3" style="--d: 0">
+            <div class="card__top">
+              <span class="card__icon"><svg class="icon"><use href="#i-pen"/></svg></span>
+              <span class="card__no">03</span>
+            </div>
+            <div class="card__bottom">
+              <h3 class="card__title">Content &amp; Storytelling</h3>
+              <p class="card__text">Geschichten, die hängen bleiben – als Text, Video oder Social-Media-Serie.</p>
+            </div>
+            <svg class="squiggle" viewBox="0 0 200 40" aria-hidden="true"><path d="M2 20c12-24 24-24 36 0s24 24 36 0 24-24 36 0 24 24 36 0 24-24 36 0"/></svg>
+          </article>
+
+          <article class="card" data-reveal data-spotlight data-tilt="3" style="--d: 1">
+            <div class="card__top">
+              <span class="card__icon"><svg class="icon"><use href="#i-mic"/></svg></span>
+              <span class="card__no">04</span>
+            </div>
+            <div class="card__bottom">
+              <h3 class="card__title">Speaking &amp; Workshops</h3>
+              <p class="card__text">Impulse auf der Bühne und Workshops, die dein Team wirklich weiterbringen.</p>
+            </div>
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+
+          <a class="card card--cta" href="#kontakt" data-reveal data-spotlight data-tilt="3" data-cursor="Los geht’s" style="--d: 2">
+            <div class="card__top">
+              <span class="card__icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+              <span class="card__no">05</span>
+            </div>
+            <div class="card__bottom">
+              <h3 class="card__title">Lass uns sprechen.</h3>
+              <p class="card__text">Ein kostenloses Erstgespräch – unverbindlich und ehrlich.</p>
+              <span class="card__go"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== PROJEKTE ============================== -->
+    <section class="work section" id="projekte">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__no">03</span>Ausgewählte Projekte</p>
+          <h2 class="h2" data-split>Arbeiten, auf die ich <em>stolz</em> bin.</h2>
+        </header>
+
+        <!-- ÄNDERN: Jede Zeile ist ein Projekt. Farben, Titel und Texte stehen direkt im Button. -->
+        <ul class="work__list" data-reveal>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--rings"
+              data-title="Studio Nord" data-year="2026" data-role="Strategie &amp; Webdesign" data-result="+240 % Anfragen in drei Monaten"
+              data-text="Neue Positionierung und ein komplett neuer Webauftritt für ein Architekturbüro, das lokal bekannt, aber überregional unsichtbar war."
+              style="--c1: #c8ff3d; --c2: #0f3d2e">
+              <span class="work__num">01</span>
+              <span class="work__title">Studio Nord</span>
+              <span class="work__tags">Markenstrategie · Website</span>
+              <span class="work__year">2026</span>
+              <span class="work__thumb art art--rings" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--lines"
+              data-title="Kranich &amp; Co." data-year="2025" data-role="Branding &amp; Content" data-result="Neue Marke in nur sechs Wochen"
+              data-text="Ein Traditionsunternehmen bekommt eine neue Bildsprache, einen frischen Ton und eine Content-Reihe, die auch jüngere Kunden erreicht."
+              style="--c1: #ff6b3d; --c2: #5b1a6b">
+              <span class="work__num">02</span>
+              <span class="work__title">Kranich &amp; Co.</span>
+              <span class="work__tags">Branding · Content</span>
+              <span class="work__year">2025</span>
+              <span class="work__thumb art art--lines" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--grid"
+              data-title="Fabrikwerk Podcast" data-year="2025" data-role="Storytelling &amp; Audio" data-result="12.000 Hörer in der ersten Staffel"
+              data-text="Konzept, Name, Auftritt und Dramaturgie für einen Business-Podcast, der Menschen hinter den Maschinen zeigt."
+              style="--c1: #3de6ff; --c2: #1a2a6b">
+              <span class="work__num">03</span>
+              <span class="work__title">Fabrikwerk Podcast</span>
+              <span class="work__tags">Storytelling · Audio</span>
+              <span class="work__year">2025</span>
+              <span class="work__thumb art art--grid" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--rings"
+              data-title="Mira Okafor" data-year="2024" data-role="Personal Branding &amp; Coaching" data-result="Vom Geheimtipp zur gebuchten Keynote-Rednerin"
+              data-text="Persönliche Marke, Website und Bühnen-Coaching für eine Rednerin, die ihre Themen endlich auf den Punkt bringen wollte."
+              style="--c1: #ffd23d; --c2: #c2410c">
+              <span class="work__num">04</span>
+              <span class="work__title">Mira Okafor</span>
+              <span class="work__tags">Personal Branding · Coaching</span>
+              <span class="work__year">2024</span>
+              <span class="work__thumb art art--rings" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--lines"
+              data-title="Heimat Kaffee" data-year="2024" data-role="Webshop &amp; Fotografie" data-result="Online-Umsatz verdoppelt"
+              data-text="Ein kleiner Röster geht online: Markenauftritt, Produktfotos und ein Shop, der sich so warm anfühlt wie der Laden um die Ecke."
+              style="--c1: #e8b98a; --c2: #3b2418">
+              <span class="work__num">05</span>
+              <span class="work__title">Heimat Kaffee</span>
+              <span class="work__tags">Webshop · Fotografie</span>
+              <span class="work__year">2024</span>
+              <span class="work__thumb art art--lines" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="work__row" type="button" data-cursor="Ansehen" data-art="art--grid"
+              data-title="Lichtblick Stiftung" data-year="2023" data-role="Kampagne &amp; Website" data-result="Spendenziel in vier Wochen erreicht"
+              data-text="Eine Kampagne mit Haltung für eine gemeinnützige Stiftung – von der Idee über das Kampagnenmotiv bis zur Landingpage."
+              style="--c1: #9b8cff; --c2: #ff7ab6">
+              <span class="work__num">06</span>
+              <span class="work__title">Lichtblick Stiftung</span>
+              <span class="work__tags">Kampagne · Website</span>
+              <span class="work__year">2023</span>
+              <span class="work__thumb art art--grid" aria-hidden="true"></span>
+              <svg class="icon work__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Schwebende Vorschau, die der Maus folgt -->
+      <div class="work__preview" aria-hidden="true">
+        <span class="work__preview-art art"></span>
+        <span class="work__preview-label"></span>
+      </div>
+    </section>
+
+
+    <!-- ============================== STIMMEN ============================== -->
+    <section class="voices section" id="stimmen">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__no">04</span>Stimmen</p>
+          <div class="voices__head">
+            <h2 class="h2" data-split>Was andere <em>sagen.</em></h2>
+            <div class="voices__controls" data-reveal>
+              <button class="icon-btn" type="button" data-voices-prev aria-label="Vorherige Stimme"><svg class="icon"><use href="#i-arrow-l"/></svg></button>
+              <button class="icon-btn" type="button" data-voices-next aria-label="Nächste Stimme"><svg class="icon"><use href="#i-arrow-r"/></svg></button>
+            </div>
+          </div>
+        </header>
+      </div>
+
+      <div class="voices__track" role="region" aria-label="Kundenstimmen" tabindex="0" data-cursor="Ziehen" data-reveal>
+        <figure class="voice">
+          <blockquote>Adam hat in drei Wochen geschafft, woran wir ein Jahr gescheitert sind: Er hat uns auf den Punkt gebracht.</blockquote>
+          <figcaption><span class="voice__avatar">LH</span><span><strong>Lena Hoffmann</strong>Gründerin, Studio Nord</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote>Klar, schnell und mit einem Auge für jedes Detail. Unsere neue Seite fühlt sich endlich nach uns an.</blockquote>
+          <figcaption><span class="voice__avatar">JW</span><span><strong>Jonas Weber</strong>Marketing, Kranich &amp; Co.</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote>Sein Workshop hat unser Team ein halbes Jahr getragen. Über die Übungen reden wir bis heute.</blockquote>
+          <figcaption><span class="voice__avatar">MO</span><span><strong>Mira Okafor</strong>Rednerin &amp; Podcasterin</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote>Ruhig, ehrlich und unglaublich gut darin, komplizierte Dinge einfach zu machen.</blockquote>
+          <figcaption><span class="voice__avatar">DR</span><span><strong>Daniel Roth</strong>Geschäftsführer, Fabrikwerk</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="voices__bar" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+
+    <!-- ============================== KONTAKT ============================== -->
+    <section class="contact section" id="kontakt">
+      <div class="container">
+        <p class="eyebrow" data-reveal><span class="eyebrow__no">05</span>Kontakt</p>
+        <h2 class="contact__title" data-split>Lass uns etwas <em>Großartiges</em> bauen.</h2>
+
+        <div class="contact__grid">
+          <div class="contact__info" data-reveal>
+            <p class="contact__lead">Du hast ein Projekt, eine Idee oder einfach eine Frage? Schreib mir – ich melde mich meist innerhalb von 24 Stunden.</p>
+
+            <!-- ÄNDERN: Das ist eine Platzhalter-Adresse -->
+            <button class="mail" type="button" data-copy="hallo@adam-jo.example" data-cursor="Kopieren" aria-label="E-Mail-Adresse kopieren: hallo@adam-jo.example">
+              <span>hallo@adam-jo.example</span>
+              <svg class="icon"><use href="#i-copy"/></svg>
+            </button>
+
+            <ul class="social">
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon"><use href="#i-arrow-ur"/></svg></a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon"><use href="#i-arrow-ur"/></svg></a></li>
+              <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon"><use href="#i-arrow-ur"/></svg></a></li>
+            </ul>
+          </div>
+
+          <div class="form-wrap" data-reveal style="--d: 1">
+            <form class="form" novalidate data-form>
+              <div class="field">
+                <div class="field__control">
+                  <input id="f-name" name="name" type="text" placeholder=" " autocomplete="name" required aria-describedby="e-name">
+                  <label for="f-name">Dein Name</label>
+                </div>
+                <p class="field__error" id="e-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <div class="field__control">
+                  <input id="f-email" name="email" type="email" placeholder=" " autocomplete="email" required aria-describedby="e-email">
+                  <label for="f-email">Deine E-Mail</label>
+                </div>
+                <p class="field__error" id="e-email" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <div class="field__control">
+                  <textarea id="f-message" name="message" rows="4" placeholder=" " required aria-describedby="e-message"></textarea>
+                  <label for="f-message">Worum geht es?</label>
+                </div>
+                <p class="field__error" id="e-message" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn--primary form__submit" type="submit" data-magnetic>
+                <span class="btn__text">Nachricht senden</span>
+                <svg class="icon"><use href="#i-arrow-ur"/></svg>
+              </button>
+            </form>
+
+            <div class="form__success" hidden role="status">
+              <span class="form__check"><svg class="icon"><use href="#i-check"/></svg></span>
+              <h3>Danke<span data-sent-name></span>!</h3>
+              <p>Deine Nachricht ist angekommen. Ich melde mich bald bei dir.</p>
+              <p class="form__demo">Hinweis: Das ist noch eine Demo – das Formular verschickt noch nichts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================== FUSSZEILE ============================== -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <p>© 2026 Adam J. O.</p>
+      <button class="to-top" type="button" data-to-top>Nach oben <svg class="icon"><use href="#i-arrow-u"/></svg></button>
+    </div>
+    <p class="footer__word" aria-hidden="true">Adam J. O.</p>
+  </footer>
+
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- Projekt-Details (öffnet sich beim Klick auf ein Projekt) -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__panel">
+      <button class="modal__close icon-btn" type="button" aria-label="Schließen" data-close><svg class="icon"><use href="#i-close"/></svg></button>
+      <div class="modal__art art" data-modal-art></div>
+      <div class="modal__body">
+        <p class="eyebrow"><span class="eyebrow__no" data-modal-year></span>Projekt</p>
+        <h3 class="modal__title" id="modal-title" data-modal-title></h3>
+        <p class="modal__text" data-modal-text></p>
+        <dl class="modal__facts">
+          <div><dt>Rolle</dt><dd data-modal-role></dd></div>
+          <div><dt>Ergebnis</dt><dd data-modal-result></dd></div>
+        </dl>
+        <a class="btn btn--primary" href="#kontakt" data-close>
+          <span class="btn__text">Ähnliches Projekt anfragen</span>
+          <svg class="icon"><use href="#i-arrow-ur"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
