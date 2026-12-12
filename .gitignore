@@ -15,3 +15,8 @@ build/
 # Random
 *.log
 .DS_Store
+
+# Nachrichten aus dem Kontaktformular und heruntergeladene Programme
+daten/
+werkzeuge/
+docs/

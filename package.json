@@ -1,9 +1,18 @@
 {
   "name": "adam-jo-website",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Personal-Branding-Website von Adam J. O.",
+  "description": "Persönliche Webseite von Adam J. O.",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "nachrichten": "node nachrichten.js",
+    "einrichten": "node einrichten.js",
+    "bauen": "node bauen.js",
+    "veroeffentlichen": "node veroeffentlichen.js",
+    "online": "node tunnel.js",
+    "online:seite": "node tunnel.js --seite"
+  },
+  "dependencies": {
+    "@ngrok/ngrok": "^1.8.1"
   }
 }
