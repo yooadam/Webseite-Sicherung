@@ -9,7 +9,7 @@ den Eintrag wählen und auf `<>` klicken. Dann siehst du die Dateien von damals.
 ## Auf dem eigenen Rechner ansehen
 
 1. **Code holen.** Entweder einfach: auf GitHub `<> Code`, dann `Download ZIP`, dann entpacken.
-   Oder mit Verlauf: in VS Code `Cmd + Shift + P`, dann „Git: Clone“ und `yooadam/Webseite` wählen.
+   Oder mit Verlauf: in VS Code `Cmd + Shift + P`, dann „Git: Clone“ und `yooadam/Webseite-Sicherung` wählen.
    Fragt der Mac nach „Entwicklerwerkzeugen“, auf Installieren klicken.
 2. **Node.js installieren** (einmalig): die LTS-Version von https://nodejs.org laden.
 3. **Starten:** im Projektordner ein Terminal öffnen und `npm start` tippen.
@@ -50,6 +50,7 @@ Sprachwechsel und Formular gehen so nicht. Die englische Seite liegt in `en/inde
 
 Die Live-Seite liegt in einem **zweiten, öffentlichen** Repository mit unauffälligem Namen.
 GitHub Pages braucht im kostenlosen Tarif ein öffentliches Repository.
+Beim Anlegen bei „Hash algorithm“ den Standard **SHA-1** lassen. SHA-256 passt nicht zu diesem Projekt.
 `npm run einrichten` führt durch die Schritte.
 `npm run veroeffentlichen` ersetzt dort jedes Mal den ganzen Inhalt.
 Ein Repository mit Quellcode, wie dieses hier, überschreibt es nie.

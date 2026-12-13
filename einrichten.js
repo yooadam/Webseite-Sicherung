@@ -51,6 +51,7 @@ const ITEMS = [
       '       - Name: etwas Unauffälliges, das man nicht errät, z. B.  kb7x2-seite',
       '       - Sichtbarkeit: Public (GitHub Pages braucht das im kostenlosen Tarif)',
       '       - NICHT "Add a README file" ankreuzen. Es soll leer bleiben.',
+      '       - Hash algorithm: SHA-1 (der Standard). NICHT SHA-256 wählen, das passt nicht zu dieser Seite.',
       '  2. Trage hier ein, wie es heißt, in der Form:  benutzername/repo-name'
     ],
     prepare: (v) => v.replace(/^https?:\/\/github\.com\//i, '').replace(/\.git$/i, '').replace(/\/+$/, '').trim(),

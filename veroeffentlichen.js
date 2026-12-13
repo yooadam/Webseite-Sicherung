@@ -79,6 +79,7 @@ try {
   git(withKey(['push', '--force', '-q', 'origin', 'main']));
 } catch (error) {
   const text = String(error.stderr || error.message);
+  if (/mismatched algorithms|hash algorithm/i.test(text)) fail(`Das GitHub-Repository "${repo}" hat ein anderes Format (SHA-256) als deine Seite.\n  Lege ein neues, leeres Repository an und lass dort bei "Hash algorithm" den Standard SHA-1 stehen.\n  Trage es danach ein mit:  npm run einrichten -- github neu`);
   if (/not found|repository .* not found/i.test(text)) fail(`GitHub findet das Repository "${repo}" nicht, oder dein Schlüssel hat dafür keine Rechte.\n  Prüfe den Namen (benutzername/repo) und ob der Schlüssel dieses Repository mit "Contents: Read and write" einschließt.`);
   if (/denied|403|permission|authentication|invalid username|401/i.test(text)) fail('GitHub lehnt deinen Schlüssel ab. Er ist vielleicht abgelaufen oder hat zu wenig Rechte.\n  Erstelle einen neuen und trage ihn mit  npm run einrichten  ein.');
   if (/resolve host|could not resolve|timed out|network/i.test(text)) fail('Die Verbindung zu GitHub klappt gerade nicht. Versuch es gleich nochmal.');
