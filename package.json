@@ -1,16 +1,19 @@
 {
   "name": "adam-jo-website",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
-  "description": "Persönliche Webseite von Adam J. O.",
+  "description": "Persönliche Webseite von Adam J. O. mit dem Netzwerk-Notizbuch",
   "scripts": {
     "start": "node server.js",
+    "seiten": "node seiten.js",
+    "test": "node --test tests/",
     "nachrichten": "node nachrichten.js",
     "einrichten": "node einrichten.js",
     "bauen": "node bauen.js",
     "veroeffentlichen": "node veroeffentlichen.js",
     "online": "node tunnel.js",
-    "online:seite": "node tunnel.js --seite"
+    "online:seite": "node tunnel.js --seite",
+    "test:browser": "node browser-tests/notizbuch.mjs && node browser-tests/sicherheit.mjs && node browser-tests/barrierefreiheit.mjs"
   },
   "dependencies": {
     "@ngrok/ngrok": "^1.8.1"

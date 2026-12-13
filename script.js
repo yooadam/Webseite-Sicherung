@@ -13,31 +13,18 @@ const $$ = (sel, scope = document) => [...scope.querySelectorAll(sel)];
 const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lang = document.documentElement.lang === 'en' ? 'en' : 'de';
+const lang = (document.documentElement.lang || 'de').slice(0, 2);
 
-// Texte, die das Skript selbst anzeigt
-const TEXT = {
-  de: {
-    menuOpen: 'Menü öffnen',
-    menuClose: 'Menü schließen',
-    name: 'Wie darf ich dich nennen?',
-    email: 'Bitte gib eine gültige E-Mail-Adresse ein.',
-    message: 'Erzähl mir kurz, worum es geht (mindestens 10 Zeichen).',
-    sending: 'Wird gesendet …',
-    failed: 'Das hat leider nicht geklappt. Bitte versuch es später noch einmal oder schreib mir auf LinkedIn.',
-    tooMany: 'Das waren gerade viele Nachrichten. Bitte warte ein paar Minuten und versuch es dann erneut.'
-  },
-  en: {
-    menuOpen: 'Open menu',
-    menuClose: 'Close menu',
-    name: 'What should I call you?',
-    email: 'Please enter a valid email address.',
-    message: 'Tell me briefly what it is about (at least 10 characters).',
-    sending: 'Sending …',
-    failed: 'Sorry, that did not work. Please try again later or write to me on LinkedIn.',
-    tooMany: 'That was a lot of messages in a short time. Please wait a few minutes and try again.'
-  }
-}[lang];
+// Texte, die das Skript selbst anzeigt. Sie stehen in texte/<sprache>.json und kommen mit der Seite (Block "js-texte").
+// Der englische Notfall-Text greift nur, falls dieser Block fehlt.
+const TEXT = (() => {
+  const fallback = {
+    menuOpen: 'Open menu', menuClose: 'Close menu', name: 'Please enter your name.',
+    email: 'Please enter a valid email address.', message: 'Please write at least 10 characters.',
+    sending: 'Sending …', failed: 'That did not work. Please try again later.', tooMany: 'Too many messages. Please wait a few minutes.'
+  };
+  try { return { ...fallback, ...JSON.parse(document.getElementById('js-texte').textContent) }; } catch (error) { return fallback; }
+})();
 
 
 /* 2. Kopfzeile & Menü ----------------------------------------------------- */

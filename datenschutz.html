@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- AUTOMATISCH ERZEUGT aus vorlagen/ und texte/. Nicht von Hand ändern, sonst gehen die Änderungen beim nächsten Start verloren. Texte ändern: texte/de.json -->
 <html lang="de">
 <head>
   <meta charset="utf-8">
@@ -14,25 +15,28 @@
 </head>
 
 <body>
+  
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
   </svg>
-  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <a class="skip" href="#content">Zum Inhalt springen</a>
 
   <header class="header" data-header>
     <div class="wrap header__inner">
-      <a class="brand" href="./" aria-label="Adam J. O. – zur Startseite">Adam J. O<span>.</span></a>
-      <a class="btn btn--ghost btn--small" href="./">Zur Startseite</a>
+      <a class="brand" href="index.html" aria-label="Adam J. O. – zur Startseite">Adam J. O<span>.</span></a>
+      <a class="btn btn--ghost btn--small" href="index.html">Zur Startseite</a>
     </div>
   </header>
 
-  <main id="inhalt">
+  <main id="content">
+
     <div class="wrap legal">
-      <a class="legal__back" href="./"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Zurück zur Startseite</a>
+      <a class="legal__back" href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Zurück zur Startseite</a>
       <h1>Datenschutz</h1>
 
-      <!-- Diesen Kasten löschen, sobald alles geprüft und ausgefüllt ist -->
+      <!-- Diesen Kasten verschwindet, sobald in einstellungen.json bei "rechtliches" geprueft auf true steht -->
       <div class="notice">
         <strong>Vorlage – bitte prüfen und ausfüllen.</strong> Ersetze alles in [eckigen Klammern] und kontrolliere, ob die Angaben zu deiner Seite passen
         (vor allem der Abschnitt „Bereitstellung der Seite“, falls du den Anbieter wechselst). Das ist eine Vorlage und keine Rechtsberatung.
@@ -55,8 +59,8 @@
       <p>Ich gebe deine Angaben nicht weiter. Ich lösche sie, sobald deine Anfrage erledigt ist, spätestens nach [6 Monaten], sofern keine gesetzliche Pflicht dagegenspricht.</p>
       <p>Zum Schutz vor Spam gibt es ein verstecktes Feld und eine Zeitprüfung. Zusätzlich zählt der Server deine Anfragen kurz im Arbeitsspeicher mit (über die IP-Adresse), um Massen-Nachrichten zu begrenzen. Diese Zählung wird nicht dauerhaft gespeichert und verschwindet nach spätestens 15 Minuten.</p>
 
-      <h2>Externe Links</h2>
-      <p>Wenn du auf einen Link zu LinkedIn klickst, verlässt du diese Seite. Dort gelten die Datenschutzbestimmungen von LinkedIn. Auf dieser Seite sind keine LinkedIn-Erweiterungen eingebunden, es werden also keine Daten übertragen, bevor du den Link anklickst.</p>
+      <h2>Netzwerk-Notizbuch</h2>
+      <p>Das Notizbuch speichert deine Einträge ausschließlich im lokalen Speicher deines Browsers (localStorage) auf deinem Gerät. Sie werden weder an mich noch an andere gesendet, ich kann sie nicht sehen. Der Speicher ist nötig, damit das Notizbuch das tut, was du dort ausdrücklich nutzt. Du kannst die Einträge jederzeit im Notizbuch löschen oder über die Einstellungen deines Browsers entfernen. Was du über andere Menschen notierst, liegt in deiner Verantwortung. Schreib nur auf, was du ihnen auch zeigen könntest.</p>
 
       <h2>Deine Rechte</h2>
       <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Schreib mir dazu einfach an die oben genannte E-Mail-Adresse.</p>
@@ -65,6 +69,7 @@
       <h2>Stand</h2>
       <p>Dezember 2026</p>
     </div>
+
   </main>
 
   <footer class="footer">
@@ -78,6 +83,8 @@
     </div>
   </footer>
 
+  <script type="application/json" id="js-texte">{"menuOpen":"Menü öffnen","menuClose":"Menü schließen","name":"Wie darf ich dich nennen?","email":"Bitte gib eine gültige E-Mail-Adresse ein.","message":"Erzähl mir kurz, worum es geht (mindestens 10 Zeichen).","sending":"Wird gesendet …","failed":"Das hat leider nicht geklappt. Bitte versuch es später noch einmal.","tooMany":"Das waren gerade viele Nachrichten. Bitte warte ein paar Minuten und versuch es dann erneut."}</script>
   <script src="script.js"></script>
+  
 </body>
 </html>

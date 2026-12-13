@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<!-- AUTOMATISCH ERZEUGT aus vorlagen/ und texte/. Nicht von Hand ändern, sonst gehen die Änderungen beim nächsten Start verloren. Texte ändern: texte/de.json -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netzwerk-Notizbuch – Adam J. O.</title>
+  <meta name="description" content="Ein Notizbuch für nach jedem Gespräch: wer, wo, worüber und wann du nachfassen willst, mit Nachrichten-Vorlagen in mehreren Sprachen. Ohne Konto, die Einträge bleiben auf deinem Gerät.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="alternate" hreflang="de" href="notizbuch.html">
+  <link rel="alternate" hreflang="en" href="en/notizbuch.html">
+  <link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="schriften/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="schriften/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="boot.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <a class="skip" href="#content">Zum Inhalt springen</a>
+
+  <header class="header" data-header>
+    <div class="wrap header__inner">
+      <a class="brand" href="index.html" aria-label="Adam J. O. – zur Startseite">Adam J. O<span>.</span></a>
+      <div class="header__right">
+        <nav class="lang" aria-label="Sprache wählen">
+          <span aria-current="true">DE</span><a href="en/notizbuch.html" hreflang="en" lang="en" aria-label="EN – Switch to English">EN</a>
+        </nav>
+        <a class="btn btn--ghost btn--small" href="index.html">Zur Startseite</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- ============================== KOPF ============================== -->
+    <section class="page-head" aria-labelledby="t-nb">
+      <div class="wrap">
+        <p class="kicker">Selbst gebaut</p>
+        <h1 class="page-head__title" id="t-nb">Netzwerk-Notizbuch</h1>
+        <p class="page-head__lead">Halte nach jedem Gespräch fest, wer, wo und worüber, und wann du dich melden willst. Dazu Nachrichten-Vorlagen auf Deutsch, Englisch, Spanisch und Arabisch.</p>
+        <ul class="facts">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Kein Konto</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Bleibt auf diesem Gerät</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Nichts wird gesendet</span></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============================== WERKZEUG ============================== -->
+    <section class="nb" aria-labelledby="t-nb-tool" data-nb>
+      <div class="wrap">
+        <h2 class="sr-only" id="t-nb-tool">Notizbuch</h2>
+        <noscript><p class="notice">Das Notizbuch braucht JavaScript. Es läuft komplett in deinem Browser.</p></noscript>
+
+        <div class="nb__bar">
+          <ul class="nb__stats" aria-label="Übersicht">
+            <li data-nb-stat-box="due"><strong data-nb-stat="due">0</strong><span>Jetzt fällig</span></li>
+            <li><strong data-nb-stat="week">0</strong><span>In 7 Tagen</span></li>
+            <li><strong data-nb-stat="all">0</strong><span>Kontakte</span></li>
+          </ul>
+          <button class="btn btn--primary" type="button" data-nb-add>Neuer Kontakt <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+        </div>
+
+        <p class="nb__notice" data-nb-notice role="status" hidden></p>
+
+        <div data-nb-list></div>
+
+        <div class="nb-empty" data-nb-empty hidden>
+          <h2 class="nb-empty__title">Noch keine Kontakte</h2>
+          <p>Nach dem nächsten guten Gespräch legst du hier einen Kontakt an. Willst du erst sehen, wie es aussieht? Dann lade ein paar Beispiele.</p>
+          <div class="nb-empty__actions">
+            <button class="btn btn--primary" type="button" data-nb-add>Ersten Kontakt anlegen <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <button class="btn btn--ghost" type="button" data-nb-examples>Beispiele laden</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== ERKLÄRUNG ============================== -->
+    <section class="section section--soft nb-info" id="how" aria-labelledby="t-nb-how">
+      <div class="wrap">
+        <div class="nb-info__grid">
+          <div class="reveal">
+            <h2 class="h3" id="t-nb-how">So funktioniert es</h2>
+            <ol class="steps">
+              <li>Nach einem Gespräch legst du einen Kontakt an: Name, wo, worüber, was ihr vereinbart habt und wann du dich melden willst.</li><li>Das Notizbuch zeigt dir, bei wem es jetzt Zeit ist. Mit einem Klick entsteht ein Nachrichten-Entwurf in der Sprache und im Ton, die du wählst.</li><li>Du liest den Entwurf, änderst ihn und kopierst ihn in dein Mail-Programm oder deine Nachrichten-App. Gesendet wird von dir, nie vom Notizbuch.</li>
+            </ol>
+          </div>
+
+          <div class="reveal">
+            <h2 class="h3">Warum das sicher ist</h2>
+            <ul class="checklist">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Alles bleibt auf diesem Gerät. Die Einträge liegen im lokalen Speicher deines Browsers. Es gibt kein Konto und keinen Server, der sie bekommt.</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Diese Seite enthält keinen Code, der Daten verschickt. Zusätzlich verbietet der Browser ihr Verbindungen nach außen im Hintergrund, auch das Laden fremder Skripte, Bilder und Schriften. Das kannst du in den Entwickler-Werkzeugen deines Browsers nachprüfen.</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Alles, was du eintippst oder aus einer Datei lädst, wird nur als Text angezeigt und nie als Code ausgeführt.</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Geladene Sicherungsdateien werden geprüft. Es zählen nur bekannte Felder mit begrenzter Länge, höchstens 500 Kontakte. Alles andere wird verworfen.</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Die Seite setzt keine Cookies und nutzt keine Analyse.</span></li>
+            </ul>
+          </div>
+
+          <div class="reveal">
+            <h2 class="h3">Was es nicht kann</h2>
+            <ul class="bullets">
+              <li>Löschst du die Daten deines Browsers oder wechselst das Gerät, sind die Einträge weg. Sichere deshalb ab und zu eine Datei.</li><li>Die Einträge sind nicht verschlüsselt. Wer dein entsperrtes Gerät oder dein Browser-Profil benutzen kann, kann sie lesen.</li><li>Es versendet nichts und meldet sich nicht von allein. Du siehst die Fälligkeiten, wenn du das Notizbuch öffnest.</li><li>Schreib nur auf, was du den Menschen auch zeigen könntest.</li>
+            </ul>
+          </div>
+        </div>
+
+        
+
+        <div class="nb-data reveal">
+          <div>
+            <h2 class="h3">Deine Daten</h2>
+            <p>Alles liegt nur in diesem Browser. Sichere ab und zu eine Datei. Mit ihr kannst du später oder auf einem anderen Gerät weitermachen.</p>
+          </div>
+          <div class="nb-data__actions">
+            <button class="btn btn--ghost btn--small" type="button" data-nb-backup>Datei sichern</button>
+            <button class="btn btn--ghost btn--small" type="button" data-nb-restore>Datei wiederherstellen</button>
+            <input type="file" accept="application/json,.json" data-nb-file hidden>
+            <button class="btn btn--ghost btn--small" type="button" data-nb-examples-remove hidden>Beispiele entfernen</button>
+            <button class="btn btn--ghost btn--small btn--danger" type="button" data-nb-delete-all>Alles löschen</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== DIALOG: KONTAKT ============================== -->
+    <dialog class="dialog" data-nb-dialog="form" aria-labelledby="nb-form-title">
+      <form class="dialog__form" method="dialog" novalidate data-nb-form>
+        <div class="dialog__head">
+          <h2 id="nb-form-title" data-nb-form-title>Neuer Kontakt</h2>
+          <button class="icon-btn" type="button" data-nb-close aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+
+        <div class="dialog__grid">
+          <div class="field">
+            <label for="nb-first">Vorname</label>
+            <input class="input" id="nb-first" name="first" type="text" maxlength="60" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="nb-last">Nachname</label>
+            <input class="input" id="nb-last" name="last" type="text" maxlength="60" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="nb-title">Titel (optional)</label>
+            <input class="input" id="nb-title" name="title" type="text" maxlength="30" autocomplete="off" aria-describedby="nb-title-hint">
+            <p class="field__hint" id="nb-title-hint">z. B. Prof. Dr.</p>
+          </div>
+          <div class="field">
+            <label for="nb-salutation">Anrede in der Nachricht</label>
+            <select class="input" id="nb-salutation" name="salutation"><option value="n">Neutral</option><option value="f">Frau</option><option value="m">Herr</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-type">Wer ist das?</label>
+            <select class="input" id="nb-type" name="type"><option value="prof">Professor/in oder Dozent/in</option><option value="company">Firma oder Recruiting</option><option value="student">Studierende</option><option value="founder">Gründer/in</option><option value="other">Sonstige</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-met">Wann habt ihr euch getroffen?</label>
+            <input class="input" id="nb-met" name="met" type="date" required>
+          </div>
+          <div class="field dialog__wide">
+            <label for="nb-place">Wo?</label>
+            <input class="input" id="nb-place" name="place" type="text" maxlength="80" autocomplete="off" aria-describedby="nb-place-hint">
+            <p class="field__hint" id="nb-place-hint">z. B. Karrieremesse oder Sprechstunde</p>
+          </div>
+          <div class="field dialog__wide">
+            <label for="nb-topic">Worüber habt ihr gesprochen?</label>
+            <input class="input" id="nb-topic" name="topic" type="text" maxlength="80" autocomplete="off" aria-describedby="nb-topic-hint">
+            <p class="field__hint" id="nb-topic-hint">Kurz, als Stichwort. Es landet in der Nachricht.</p>
+          </div>
+          <div class="field dialog__wide">
+            <label for="nb-next">Vereinbarter nächster Schritt</label>
+            <input class="input" id="nb-next" name="next" type="text" maxlength="120" autocomplete="off" aria-describedby="nb-next-hint">
+            <p class="field__hint" id="nb-next-hint">z. B. Ich schicke meinen Lebenslauf</p>
+          </div>
+          <div class="field">
+            <label for="nb-due">Nachfassen am</label>
+            <input class="input" id="nb-due" name="due" type="date">
+          </div>
+          <div class="field">
+            <label for="nb-lang">Sprache der Nachricht</label>
+            <select class="input" id="nb-lang" name="lang"><option value="de" lang="de">Deutsch</option><option value="en" lang="en">English</option><option value="es" lang="es">Español (Entwurf)</option><option value="ar" lang="ar">العربية (Entwurf)</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-tone">Ton</label>
+            <select class="input" id="nb-tone" name="tone"><option value="formal">Förmlich (Sie)</option><option value="casual">Locker (du)</option></select>
+          </div>
+          <div class="field dialog__wide">
+            <label for="nb-notes">Private Notizen</label>
+            <textarea class="input" id="nb-notes" name="notes" maxlength="600" rows="3" aria-describedby="nb-notes-hint"></textarea>
+            <p class="field__hint" id="nb-notes-hint">Nur für dich. Das kommt nie in eine Nachricht.</p>
+          </div>
+        </div>
+
+        <p class="form__status" data-nb-form-error role="alert"></p>
+
+        <div class="dialog__foot">
+          <button class="btn btn--ghost" type="button" data-nb-close>Abbrechen</button>
+          <button class="btn btn--primary" type="submit">Speichern</button>
+        </div>
+      </form>
+    </dialog>
+
+
+    <!-- ============================== DIALOG: NACHRICHT ============================== -->
+    <dialog class="dialog dialog--wide" data-nb-dialog="message" aria-labelledby="nb-msg-title">
+      <div class="dialog__form">
+        <div class="dialog__head">
+          <h2 id="nb-msg-title">Nachricht vorbereiten</h2>
+          <button class="icon-btn" type="button" data-nb-close aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+        <p class="dialog__sub" data-nb-msg-for></p>
+
+        <div class="dialog__grid">
+          <div class="field">
+            <label for="nb-msg-template">Anlass</label>
+            <select class="input" id="nb-msg-template" data-nb-msg="template"><option value="thanks">Danke nach dem Gespräch</option><option value="request">Um ein Gespräch bitten</option><option value="nudge">Freundlich nachfragen</option><option value="update">Kurzes Update geben</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-msg-lang">Sprache</label>
+            <select class="input" id="nb-msg-lang" data-nb-msg="lang"><option value="de" lang="de">Deutsch</option><option value="en" lang="en">English</option><option value="es" lang="es">Español (Entwurf)</option><option value="ar" lang="ar">العربية (Entwurf)</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-msg-tone">Ton</label>
+            <select class="input" id="nb-msg-tone" data-nb-msg="tone"><option value="formal">Förmlich (Sie)</option><option value="casual">Locker (du)</option></select>
+          </div>
+          <div class="field">
+            <label for="nb-msg-me">Dein Name für die Unterschrift</label>
+            <input class="input" id="nb-msg-me" data-nb-msg="me" type="text" maxlength="60" autocomplete="off">
+          </div>
+          <p class="field__hint dialog__wide" data-nb-msg-draft hidden>Entwurf, noch nicht geprüft</p>
+          <div class="field dialog__wide">
+            <label for="nb-msg-subject">Betreff</label>
+            <div class="copyrow">
+              <input class="input" id="nb-msg-subject" data-nb-msg="subject" type="text" dir="auto" readonly>
+              <button class="btn btn--ghost btn--small" type="button" data-nb-copy="subject">Betreff kopieren</button>
+            </div>
+          </div>
+          <div class="field dialog__wide">
+            <label for="nb-msg-text">Dein Entwurf</label>
+            <textarea class="input" id="nb-msg-text" data-nb-msg="text" rows="13" dir="auto" aria-describedby="nb-msg-hint"></textarea>
+            <p class="field__hint" id="nb-msg-hint">Das ist ein Entwurf. Lies ihn durch und ändere ihn, bis er nach dir klingt. Stellen in [eckigen Klammern] musst du selbst ergänzen. Wenn du Anlass, Sprache oder Ton änderst, wird der Text neu erzeugt.</p>
+          </div>
+        </div>
+
+        <p class="form__status form__status--ok" data-nb-msg-status role="status"></p>
+
+        <div class="dialog__foot">
+          <button class="btn btn--ghost" type="button" data-nb-close>Schließen</button>
+          <button class="btn btn--primary" type="button" data-nb-copy="text">Text kopieren</button>
+        </div>
+      </div>
+    </dialog>
+
+
+    <!-- ============================== DIALOG: ERINNERUNG ============================== -->
+    <dialog class="dialog dialog--small" data-nb-dialog="reminder" aria-labelledby="nb-rem-title">
+      <div class="dialog__form">
+        <h2 id="nb-rem-title">Nachgefasst</h2>
+        <p>Wann soll dich das Notizbuch wieder an diese Person erinnern?</p>
+        <div class="choices">
+          <button class="btn btn--ghost" type="button" data-nb-remind="7">In 1 Woche</button>
+          <button class="btn btn--ghost" type="button" data-nb-remind="30">In 1 Monat</button>
+          <button class="btn btn--ghost" type="button" data-nb-remind="90">In 3 Monaten</button>
+          <button class="btn btn--ghost" type="button" data-nb-remind="0">Nicht mehr</button>
+        </div>
+        <div class="dialog__foot">
+          <button class="btn btn--ghost" type="button" data-nb-close>Abbrechen</button>
+        </div>
+      </div>
+    </dialog>
+
+
+    <!-- ============================== DIALOG: ALLES LÖSCHEN ============================== -->
+    <dialog class="dialog dialog--small" data-nb-dialog="confirm" aria-labelledby="nb-confirm-title">
+      <div class="dialog__form">
+        <h2 id="nb-confirm-title">Alles löschen?</h2>
+        <p>Alle Kontakte und Notizen auf diesem Gerät werden gelöscht. Das lässt sich nicht rückgängig machen. Sichere vorher eine Datei, wenn du etwas behalten willst.</p>
+        <div class="dialog__foot">
+          <button class="btn btn--ghost" type="button" data-nb-close>Abbrechen</button>
+          <button class="btn btn--primary btn--danger-solid" type="button" data-nb-confirm-yes>Ja, alles löschen</button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" data-nb-toast role="status" aria-live="polite"></div>
+
+    <script type="application/json" id="nb-vorlagen">{"de":{"draft":false,"label":"Deutsch","greeting":{"formal_f":"Sehr geehrte Frau [[{title} ]]{last},","formal_m":"Sehr geehrter Herr [[{title} ]]{last},","formal_n":"Guten Tag {full},","casual":"Hallo {first},"},"closing":{"formal":"Mit freundlichen Grüßen","casual":"Viele Grüße"},"templates":{"thanks":{"subject":"Danke für das Gespräch am {date}","formal":"{greeting}\n\nvielen Dank für das Gespräch am {date}[[ ({place})]]. [[Besonders interessant fand ich Ihre Gedanken zum Thema „{topic}“. ]]Ich habe viel daraus mitgenommen.\n\n[[Wie besprochen: {next}.\n\n]]Ich würde mich freuen, wenn wir in Kontakt bleiben.\n\n{closing}\n{me}","casual":"{greeting}\n\ndanke dir für das Gespräch am {date}[[ ({place})]]! [[Besonders spannend fand ich, was du zum Thema „{topic}“ gesagt hast. ]]Ich habe viel mitgenommen.\n\n[[Wie besprochen: {next}.\n\n]]Lass uns gern in Kontakt bleiben.\n\n{closing}\n{me}"},"request":{"subject":"Anfrage: kurzes Gespräch[[ zum Thema „{topic}“]]","formal":"{greeting}\n\nwir haben uns am {date}[[ ({place})]] kennengelernt. [[Das Thema „{topic}“ beschäftigt mich seitdem. ]]Dürfte ich Sie um ein kurzes Gespräch von etwa 15 Minuten bitten, gern auch per Videoanruf?\n\n[[Mein Anliegen: {next}.\n\n]]Ich richte mich gern nach Ihrem Terminkalender.\n\n{closing}\n{me}","casual":"{greeting}\n\nwir haben uns am {date}[[ ({place})]] kennengelernt. [[Das Thema „{topic}“ beschäftigt mich seitdem. ]]Hättest du Lust auf ein kurzes Gespräch von etwa 15 Minuten, gern auch per Videoanruf?\n\n[[Mein Anliegen: {next}.\n\n]]Ich richte mich nach dir.\n\n{closing}\n{me}"},"nudge":{"subject":"Kurze Nachfrage[[ zum Thema „{topic}“]]","formal":"{greeting}\n\nich wollte mich noch einmal kurz melden, falls meine letzte Nachricht untergegangen ist. Wir hatten uns am {date}[[ ({place})]] unterhalten.\n\n[[Mein Anliegen: {next}.\n\n]]Über eine kurze Antwort würde ich mich sehr freuen. Falls es gerade nicht passt, ist das selbstverständlich in Ordnung.\n\n{closing}\n{me}","casual":"{greeting}\n\nich wollte mich noch einmal kurz melden, falls meine letzte Nachricht untergegangen ist. Wir hatten uns am {date}[[ ({place})]] unterhalten.\n\n[[Mein Anliegen: {next}.\n\n]]Über eine kurze Antwort würde ich mich freuen. Falls es gerade nicht passt, ist das völlig okay.\n\n{closing}\n{me}"},"update":{"subject":"Kurzes Update[[ zum Thema „{topic}“]]","formal":"{greeting}\n\nseit unserem Gespräch am {date}[[ ({place})]] ist einiges passiert. [[Zum Thema „{topic}“: ]][Hier in ein bis zwei Sätzen ergänzen, was du seitdem gemacht hast.]\n\nVielen Dank noch einmal für Ihre Zeit und Ihre Anregungen.\n\n{closing}\n{me}","casual":"{greeting}\n\nseit unserem Gespräch am {date}[[ ({place})]] ist einiges passiert. [[Zum Thema „{topic}“: ]][Hier in ein bis zwei Sätzen ergänzen, was du seitdem gemacht hast.]\n\nNoch mal danke für deine Zeit und deine Tipps.\n\n{closing}\n{me}"}}},"en":{"draft":false,"label":"English","greeting":{"formal_f":"Dear [[{title} {last}||Ms {last}]],","formal_m":"Dear [[{title} {last}||Mr {last}]],","formal_n":"Dear {full},","casual":"Hi {first},"},"closing":{"formal":"Kind regards","casual":"Best"},"templates":{"thanks":{"subject":"Thank you for our conversation on {date}","formal":"{greeting}\n\nThank you very much for our conversation on {date}[[ ({place})]]. [[I particularly enjoyed hearing your thoughts on “{topic}”. ]]I took a lot away from it.\n\n[[As discussed: {next}.\n\n]]I would be glad to stay in touch.\n\n{closing}\n{me}","casual":"{greeting}\n\nThanks for the chat on {date}[[ ({place})]]! [[I really liked what you said about “{topic}”. ]]I took a lot away from it.\n\n[[As discussed: {next}.\n\n]]Let's stay in touch!\n\n{closing}\n{me}"},"request":{"subject":"Request: a short conversation[[ about “{topic}”]]","formal":"{greeting}\n\nWe met on {date}[[ ({place})]]. [[The topic of “{topic}” has stayed on my mind. ]]Would you be open to a short conversation of about 15 minutes, in person or by video call?\n\n[[What I would like to ask: {next}.\n\n]]I am happy to work around your schedule.\n\n{closing}\n{me}","casual":"{greeting}\n\nWe met on {date}[[ ({place})]]. [[The topic of “{topic}” has stayed on my mind. ]]Would you be up for a short chat of about 15 minutes, in person or by video call?\n\n[[What I wanted to ask: {next}.\n\n]]I'll work around your schedule.\n\n{closing}\n{me}"},"nudge":{"subject":"A quick follow-up[[ on “{topic}”]]","formal":"{greeting}\n\nI wanted to follow up briefly in case my last message got lost. We spoke on {date}[[ ({place})]].\n\n[[What I would like to ask: {next}.\n\n]]I would appreciate a short reply. If now is not a good time, that is completely fine.\n\n{closing}\n{me}","casual":"{greeting}\n\nI wanted to follow up briefly in case my last message got lost. We spoke on {date}[[ ({place})]].\n\n[[What I wanted to ask: {next}.\n\n]]A short reply would be great. If now isn't a good time, no worries at all.\n\n{closing}\n{me}"},"update":{"subject":"A short update[[ on “{topic}”]]","formal":"{greeting}\n\nA lot has happened since our conversation on {date}[[ ({place})]]. [[On “{topic}”: ]][Add one or two sentences here about what you have done since.]\n\nThank you again for your time and your advice.\n\n{closing}\n{me}","casual":"{greeting}\n\nA lot has happened since we talked on {date}[[ ({place})]]. [[On “{topic}”: ]][Add one or two sentences here about what you have done since.]\n\nThanks again for your time and your tips.\n\n{closing}\n{me}"}}},"es":{"draft":true,"label":"Español","greeting":{"formal_f":"Estimada [[{title} {last}||señora {last}]]:","formal_m":"Estimado [[{title} {last}||señor {last}]]:","formal_n":"Estimado/a {full}:","casual":"Hola {first},"},"closing":{"formal":"Un cordial saludo","casual":"Un saludo"},"templates":{"thanks":{"subject":"Gracias por la conversación del {date}","formal":"{greeting}\n\nMuchas gracias por la conversación del {date}[[ ({place})]]. [[Me pareció especialmente interesante lo que comentó sobre «{topic}». ]]Me llevé muchas ideas.\n\n[[Como acordamos: {next}.\n\n]]Me alegraría mucho seguir en contacto.\n\n{closing},\n{me}","casual":"{greeting}\n\nmuchas gracias por la charla del {date}[[ ({place})]]. [[Me gustó mucho lo que dijiste sobre «{topic}». ]]Me llevé muchas ideas.\n\n[[Como acordamos: {next}.\n\n]]¡Sigamos en contacto!\n\n{closing},\n{me}"},"request":{"subject":"Solicitud: una breve conversación[[ sobre «{topic}»]]","formal":"{greeting}\n\nNos conocimos el {date}[[ ({place})]]. [[El tema «{topic}» me sigue interesando. ]]¿Podría concederme una breve conversación de unos 15 minutos, en persona o por videollamada?\n\n[[Mi petición: {next}.\n\n]]Me adapto con gusto a su agenda.\n\n{closing},\n{me}","casual":"{greeting}\n\nnos conocimos el {date}[[ ({place})]]. [[El tema «{topic}» me sigue interesando. ]]¿Te apetece una charla corta de unos 15 minutos, en persona o por videollamada?\n\n[[Lo que quería pedirte: {next}.\n\n]]Me adapto a ti.\n\n{closing},\n{me}"},"nudge":{"subject":"Una breve consulta[[ sobre «{topic}»]]","formal":"{greeting}\n\nQuería escribirle de nuevo brevemente por si mi último mensaje se perdió. Hablamos el {date}[[ ({place})]].\n\n[[Mi petición: {next}.\n\n]]Agradecería mucho una breve respuesta. Si ahora no es buen momento, no hay ningún problema.\n\n{closing},\n{me}","casual":"{greeting}\n\nquería escribirte de nuevo por si mi último mensaje se perdió. Hablamos el {date}[[ ({place})]].\n\n[[Lo que quería pedirte: {next}.\n\n]]Me haría ilusión una respuesta corta. Si ahora no te viene bien, no pasa nada.\n\n{closing},\n{me}"},"update":{"subject":"Una breve novedad[[ sobre «{topic}»]]","formal":"{greeting}\n\nDesde nuestra conversación del {date}[[ ({place})]] han pasado muchas cosas. [[Sobre «{topic}»: ]][Añade aquí una o dos frases sobre lo que has hecho desde entonces.]\n\nMuchas gracias de nuevo por su tiempo y sus consejos.\n\n{closing},\n{me}","casual":"{greeting}\n\ndesde nuestra charla del {date}[[ ({place})]] han pasado muchas cosas. [[Sobre «{topic}»: ]][Añade aquí una o dos frases sobre lo que has hecho desde entonces.]\n\nGracias otra vez por tu tiempo y tus consejos.\n\n{closing},\n{me}"}}},"ar":{"draft":true,"label":"العربية","greeting":{"formal_f":"السيدة [[{title} {last}||{last}]] المحترمة،","formal_m":"السيد [[{title} {last}||{last}]] المحترم،","formal_n":"السيد/السيدة {full} المحترم/ة،","casual":"مرحباً {first}،"},"closing":{"formal":"مع خالص التقدير","casual":"مع تحياتي"},"templates":{"thanks":{"subject":"شكراً على اللقاء بتاريخ {date}","formal":"{greeting}\n\nأشكركم جزيل الشكر على اللقاء الذي جمعنا بتاريخ {date}[[ ({place})]]. [[أعجبني بشكل خاص ما ذكرتموه حول «{topic}». ]]لقد استفدت كثيراً من حديثنا.\n\n[[كما اتفقنا: {next}.\n\n]]يسعدني أن نبقى على تواصل.\n\n{closing}،\n{me}","casual":"{greeting}\n\nشكراً لك على اللقاء بتاريخ {date}[[ ({place})]]! [[أعجبني كثيراً ما قلته عن «{topic}». ]]لقد استفدت كثيراً من حديثنا.\n\n[[كما اتفقنا: {next}.\n\n]]دعنا نبقى على تواصل!\n\n{closing}،\n{me}"},"request":{"subject":"طلب: مقابلة قصيرة[[ حول «{topic}»]]","formal":"{greeting}\n\nالتقينا بتاريخ {date}[[ ({place})]]. [[ما زال موضوع «{topic}» يشغل تفكيري. ]]هل يمكنني أن أطلب منكم مقابلة قصيرة مدتها نحو 15 دقيقة، حضورياً أو عبر مكالمة فيديو؟\n\n[[طلبي: {next}.\n\n]]يمكنني التكيّف مع جدولكم.\n\n{closing}،\n{me}","casual":"{greeting}\n\nالتقينا بتاريخ {date}[[ ({place})]]. [[ما زال موضوع «{topic}» يشغل تفكيري. ]]هل يناسبك حديث قصير مدته نحو 15 دقيقة، حضورياً أو عبر مكالمة فيديو؟\n\n[[ما أودّ طلبه: {next}.\n\n]]يمكنني التكيّف مع وقتك.\n\n{closing}،\n{me}"},"nudge":{"subject":"متابعة قصيرة[[ بخصوص «{topic}»]]","formal":"{greeting}\n\nأردت أن أتواصل معكم مرة أخرى باختصار، تحسباً لأن تكون رسالتي السابقة قد فاتتكم. تحدثنا بتاريخ {date}[[ ({place})]].\n\n[[طلبي: {next}.\n\n]]يسعدني أن أتلقى رداً قصيراً. وإن لم يكن الوقت مناسباً الآن، فلا بأس بذلك إطلاقاً.\n\n{closing}،\n{me}","casual":"{greeting}\n\nأردت أن أتواصل معك مرة أخرى باختصار، تحسباً لأن تكون رسالتي السابقة قد فاتتك. تحدثنا بتاريخ {date}[[ ({place})]].\n\n[[ما أودّ طلبه: {next}.\n\n]]يسعدني أن أتلقى رداً قصيراً. وإن لم يكن الوقت مناسباً الآن، فلا مشكلة إطلاقاً.\n\n{closing}،\n{me}"},"update":{"subject":"مستجدات قصيرة[[ بخصوص «{topic}»]]","formal":"{greeting}\n\nحدث الكثير منذ لقائنا بتاريخ {date}[[ ({place})]]. [[بخصوص «{topic}»: ]][أضف هنا جملة أو جملتين عمّا قمت به منذ ذلك الحين.]\n\nأكرر شكري على وقتكم وتوجيهاتكم.\n\n{closing}،\n{me}","casual":"{greeting}\n\nحدث الكثير منذ حديثنا بتاريخ {date}[[ ({place})]]. [[بخصوص «{topic}»: ]][أضف هنا جملة أو جملتين عمّا قمت به منذ ذلك الحين.]\n\nشكراً مرة أخرى على وقتك ونصائحك.\n\n{closing}،\n{me}"}}}}</script>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© 2026 Adam J. O.</p>
+      <nav class="footer__nav" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+      <button class="to-top" type="button" data-to-top>Nach oben <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+    </div>
+  </footer>
+
+  <script type="application/json" id="js-texte">{"menuOpen":"Menü öffnen","menuClose":"Menü schließen","name":"Wie darf ich dich nennen?","email":"Bitte gib eine gültige E-Mail-Adresse ein.","message":"Erzähl mir kurz, worum es geht (mindestens 10 Zeichen).","sending":"Wird gesendet …","failed":"Das hat leider nicht geklappt. Bitte versuch es später noch einmal.","tooMany":"Das waren gerade viele Nachrichten. Bitte warte ein paar Minuten und versuch es dann erneut.","saved":"Gespeichert.","deleted":"Kontakt gelöscht.","undo":"Rückgängig","copied":"Kopiert.","copyFailed":"Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn von Hand.","backupDone":"Sicherung heruntergeladen.","restoreOk":"Wiederhergestellt: {n} Kontakte.","restoreSkipped":"{n} ungültige Einträge wurden übersprungen.","restoreBad":"Diese Datei ist keine gültige Sicherung des Notizbuchs.","restoreBig":"Die Datei ist zu groß (höchstens 1 MB).","storageOff":"Dein Browser speichert hier nichts dauerhaft (zum Beispiel im privaten Modus). Deine Einträge gehen verloren, sobald du die Seite schließt. Sichere sie vorher als Datei.","storageFull":"Der Speicher deines Browsers ist voll. Sichere deine Daten als Datei und lösche alte Einträge.","storageBroken":"Die gespeicherten Daten waren beschädigt. Eine Kopie wurde zur Sicherheit aufgehoben, das Notizbuch startet leer.","limit":"Es sind höchstens {n} Kontakte möglich.","errName":"Bitte gib einen Vor- oder Nachnamen ein.","errDate":"Bitte gib ein gültiges Datum ein.","dueToday":"heute fällig","dueIn_one":"in {n} Tag fällig","dueIn_other":"in {n} Tagen fällig","late_one":"seit {n} Tag überfällig","late_other":"seit {n} Tagen überfällig","noDue":"kein Termin","met":"getroffen am {date}","forContact":"Für {name}","deletedAll":"Alles gelöscht.","examplesLoaded":"Beispiele geladen. Sie sind als Beispiel markiert.","examplesRemoved":"Beispiele entfernt.","doneSaved":"Notiert.","draftSuffix":" (Entwurf)","cardTopic":"Thema","cardNext":"Nächster Schritt","cardNotes":"Notizen","cardExample":"Beispiel","cardMessage":"Nachricht","cardDone":"Nachgefasst","cardEdit":"Bearbeiten","cardDelete":"Löschen","formAddTitle":"Neuer Kontakt","formEditTitle":"Kontakt bearbeiten","group_due":"Jetzt fällig","group_soon":"Demnächst","group_none":"Ohne Termin","meMissing":"Dein Name"}</script>
+  <script src="script.js"></script>
+  <script src="notizbuch.js"></script>
+  
+</body>
+</html>

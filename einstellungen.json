@@ -1,0 +1,36 @@
+{
+  "_hilfe": "Hier stehen Einstellungen, die für alle Sprachen gelten. Zwischen den Einträgen steht ein Komma, nach dem letzten nicht. Texte stehen in geraden Anführungszeichen. Zeilen, die mit einem Unterstrich beginnen, sind nur Notizen.",
+
+  "name": "Adam J. O.",
+  "jahr": 2026,
+  "stand": "Dezember 2026",
+
+  "_linkedin": "Dein Profil, zum Beispiel https://www.linkedin.com/in/dein-name/ . Bleibt es leer, zeigt die Seite keinen LinkedIn-Knopf (besser als ein falscher Link).",
+  "linkedin": "",
+
+  "_foto": "Leg ein Foto in den Ordner bilder und schreib hier den Pfad auf, zum Beispiel bilder/adam.jpg . Leer = kein Foto.",
+  "foto": "",
+
+  "_standort": "Zum Beispiel Hamburg. Leer = wird nicht angezeigt.",
+  "standort": "",
+
+  "_sprachen": "true = geprüft und veröffentlicht. false = Entwurf: Du siehst ihn beim Arbeiten, Besucher nicht.",
+  "sprachen": {
+    "de": true,
+    "en": true,
+    "es": false,
+    "ar": false
+  },
+
+  "_rechtliches": "Diese Angaben stehen später öffentlich im Impressum. Trag nur ein, was du wirklich veröffentlichen willst. Setze geprueft erst auf true, wenn du alles kontrolliert hast.",
+  "rechtliches": {
+    "name": "",
+    "strasse": "",
+    "ort": "",
+    "email": "",
+    "geprueft": false
+  },
+
+  "_ki_hinweis": "Auf true setzen, wenn der Satz zur KI-Unterstützung auf der Making-of-Seite erscheinen soll. Mach das erst, wenn du die Seite im Spickzettel verstanden hast.",
+  "ki_hinweis": false
+}

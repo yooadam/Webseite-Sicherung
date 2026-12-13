@@ -1,0 +1,135 @@
+{
+  "_hilfe": "Das sind die Nachrichten-Vorlagen des Netzwerk-Notizbuchs. {name} wird durch Angaben aus dem Kontakt ersetzt: {greeting} {closing} {first} {last} {full} {title} {place} {topic} {next} {date} {me}. Was in [[doppelten eckigen Klammern]] steht, kommt nur vor, wenn alles darin Eingetragene ausgefüllt ist. Mit || trennst du Alternativen: [[{title} {last}||Frau {last}]] nimmt die erste, die vollständig ist. Einfache [eckige Klammern] sind Hinweise, die die Person selbst ersetzt. Ob Spanisch und Arabisch veröffentlicht werden, stellst du in einstellungen.json unter vorlagen_sprachen ein.",
+
+  "de": {
+    "label": "Deutsch",
+    "greeting": {
+      "formal_f": "Sehr geehrte Frau [[{title} ]]{last},",
+      "formal_m": "Sehr geehrter Herr [[{title} ]]{last},",
+      "formal_n": "Guten Tag {full},",
+      "casual": "Hallo {first},"
+    },
+    "closing": { "formal": "Mit freundlichen Grüßen", "casual": "Viele Grüße" },
+    "templates": {
+      "thanks": {
+        "subject": "Danke für das Gespräch am {date}",
+        "formal": "{greeting}\n\nvielen Dank für das Gespräch am {date}[[ ({place})]]. [[Besonders interessant fand ich Ihre Gedanken zum Thema „{topic}“. ]]Ich habe viel daraus mitgenommen.\n\n[[Wie besprochen: {next}.\n\n]]Ich würde mich freuen, wenn wir in Kontakt bleiben.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\ndanke dir für das Gespräch am {date}[[ ({place})]]! [[Besonders spannend fand ich, was du zum Thema „{topic}“ gesagt hast. ]]Ich habe viel mitgenommen.\n\n[[Wie besprochen: {next}.\n\n]]Lass uns gern in Kontakt bleiben.\n\n{closing}\n{me}"
+      },
+      "request": {
+        "subject": "Anfrage: kurzes Gespräch[[ zum Thema „{topic}“]]",
+        "formal": "{greeting}\n\nwir haben uns am {date}[[ ({place})]] kennengelernt. [[Das Thema „{topic}“ beschäftigt mich seitdem. ]]Dürfte ich Sie um ein kurzes Gespräch von etwa 15 Minuten bitten, gern auch per Videoanruf?\n\n[[Mein Anliegen: {next}.\n\n]]Ich richte mich gern nach Ihrem Terminkalender.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nwir haben uns am {date}[[ ({place})]] kennengelernt. [[Das Thema „{topic}“ beschäftigt mich seitdem. ]]Hättest du Lust auf ein kurzes Gespräch von etwa 15 Minuten, gern auch per Videoanruf?\n\n[[Mein Anliegen: {next}.\n\n]]Ich richte mich nach dir.\n\n{closing}\n{me}"
+      },
+      "nudge": {
+        "subject": "Kurze Nachfrage[[ zum Thema „{topic}“]]",
+        "formal": "{greeting}\n\nich wollte mich noch einmal kurz melden, falls meine letzte Nachricht untergegangen ist. Wir hatten uns am {date}[[ ({place})]] unterhalten.\n\n[[Mein Anliegen: {next}.\n\n]]Über eine kurze Antwort würde ich mich sehr freuen. Falls es gerade nicht passt, ist das selbstverständlich in Ordnung.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nich wollte mich noch einmal kurz melden, falls meine letzte Nachricht untergegangen ist. Wir hatten uns am {date}[[ ({place})]] unterhalten.\n\n[[Mein Anliegen: {next}.\n\n]]Über eine kurze Antwort würde ich mich freuen. Falls es gerade nicht passt, ist das völlig okay.\n\n{closing}\n{me}"
+      },
+      "update": {
+        "subject": "Kurzes Update[[ zum Thema „{topic}“]]",
+        "formal": "{greeting}\n\nseit unserem Gespräch am {date}[[ ({place})]] ist einiges passiert. [[Zum Thema „{topic}“: ]][Hier in ein bis zwei Sätzen ergänzen, was du seitdem gemacht hast.]\n\nVielen Dank noch einmal für Ihre Zeit und Ihre Anregungen.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nseit unserem Gespräch am {date}[[ ({place})]] ist einiges passiert. [[Zum Thema „{topic}“: ]][Hier in ein bis zwei Sätzen ergänzen, was du seitdem gemacht hast.]\n\nNoch mal danke für deine Zeit und deine Tipps.\n\n{closing}\n{me}"
+      }
+    }
+  },
+
+  "en": {
+    "label": "English",
+    "greeting": {
+      "formal_f": "Dear [[{title} {last}||Ms {last}]],",
+      "formal_m": "Dear [[{title} {last}||Mr {last}]],",
+      "formal_n": "Dear {full},",
+      "casual": "Hi {first},"
+    },
+    "closing": { "formal": "Kind regards", "casual": "Best" },
+    "templates": {
+      "thanks": {
+        "subject": "Thank you for our conversation on {date}",
+        "formal": "{greeting}\n\nThank you very much for our conversation on {date}[[ ({place})]]. [[I particularly enjoyed hearing your thoughts on “{topic}”. ]]I took a lot away from it.\n\n[[As discussed: {next}.\n\n]]I would be glad to stay in touch.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nThanks for the chat on {date}[[ ({place})]]! [[I really liked what you said about “{topic}”. ]]I took a lot away from it.\n\n[[As discussed: {next}.\n\n]]Let's stay in touch!\n\n{closing}\n{me}"
+      },
+      "request": {
+        "subject": "Request: a short conversation[[ about “{topic}”]]",
+        "formal": "{greeting}\n\nWe met on {date}[[ ({place})]]. [[The topic of “{topic}” has stayed on my mind. ]]Would you be open to a short conversation of about 15 minutes, in person or by video call?\n\n[[What I would like to ask: {next}.\n\n]]I am happy to work around your schedule.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nWe met on {date}[[ ({place})]]. [[The topic of “{topic}” has stayed on my mind. ]]Would you be up for a short chat of about 15 minutes, in person or by video call?\n\n[[What I wanted to ask: {next}.\n\n]]I'll work around your schedule.\n\n{closing}\n{me}"
+      },
+      "nudge": {
+        "subject": "A quick follow-up[[ on “{topic}”]]",
+        "formal": "{greeting}\n\nI wanted to follow up briefly in case my last message got lost. We spoke on {date}[[ ({place})]].\n\n[[What I would like to ask: {next}.\n\n]]I would appreciate a short reply. If now is not a good time, that is completely fine.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nI wanted to follow up briefly in case my last message got lost. We spoke on {date}[[ ({place})]].\n\n[[What I wanted to ask: {next}.\n\n]]A short reply would be great. If now isn't a good time, no worries at all.\n\n{closing}\n{me}"
+      },
+      "update": {
+        "subject": "A short update[[ on “{topic}”]]",
+        "formal": "{greeting}\n\nA lot has happened since our conversation on {date}[[ ({place})]]. [[On “{topic}”: ]][Add one or two sentences here about what you have done since.]\n\nThank you again for your time and your advice.\n\n{closing}\n{me}",
+        "casual": "{greeting}\n\nA lot has happened since we talked on {date}[[ ({place})]]. [[On “{topic}”: ]][Add one or two sentences here about what you have done since.]\n\nThanks again for your time and your tips.\n\n{closing}\n{me}"
+      }
+    }
+  },
+
+  "es": {
+    "label": "Español",
+    "greeting": {
+      "formal_f": "Estimada [[{title} {last}||señora {last}]]:",
+      "formal_m": "Estimado [[{title} {last}||señor {last}]]:",
+      "formal_n": "Estimado/a {full}:",
+      "casual": "Hola {first},"
+    },
+    "closing": { "formal": "Un cordial saludo", "casual": "Un saludo" },
+    "templates": {
+      "thanks": {
+        "subject": "Gracias por la conversación del {date}",
+        "formal": "{greeting}\n\nMuchas gracias por la conversación del {date}[[ ({place})]]. [[Me pareció especialmente interesante lo que comentó sobre «{topic}». ]]Me llevé muchas ideas.\n\n[[Como acordamos: {next}.\n\n]]Me alegraría mucho seguir en contacto.\n\n{closing},\n{me}",
+        "casual": "{greeting}\n\nmuchas gracias por la charla del {date}[[ ({place})]]. [[Me gustó mucho lo que dijiste sobre «{topic}». ]]Me llevé muchas ideas.\n\n[[Como acordamos: {next}.\n\n]]¡Sigamos en contacto!\n\n{closing},\n{me}"
+      },
+      "request": {
+        "subject": "Solicitud: una breve conversación[[ sobre «{topic}»]]",
+        "formal": "{greeting}\n\nNos conocimos el {date}[[ ({place})]]. [[El tema «{topic}» me sigue interesando. ]]¿Podría concederme una breve conversación de unos 15 minutos, en persona o por videollamada?\n\n[[Mi petición: {next}.\n\n]]Me adapto con gusto a su agenda.\n\n{closing},\n{me}",
+        "casual": "{greeting}\n\nnos conocimos el {date}[[ ({place})]]. [[El tema «{topic}» me sigue interesando. ]]¿Te apetece una charla corta de unos 15 minutos, en persona o por videollamada?\n\n[[Lo que quería pedirte: {next}.\n\n]]Me adapto a ti.\n\n{closing},\n{me}"
+      },
+      "nudge": {
+        "subject": "Una breve consulta[[ sobre «{topic}»]]",
+        "formal": "{greeting}\n\nQuería escribirle de nuevo brevemente por si mi último mensaje se perdió. Hablamos el {date}[[ ({place})]].\n\n[[Mi petición: {next}.\n\n]]Agradecería mucho una breve respuesta. Si ahora no es buen momento, no hay ningún problema.\n\n{closing},\n{me}",
+        "casual": "{greeting}\n\nquería escribirte de nuevo por si mi último mensaje se perdió. Hablamos el {date}[[ ({place})]].\n\n[[Lo que quería pedirte: {next}.\n\n]]Me haría ilusión una respuesta corta. Si ahora no te viene bien, no pasa nada.\n\n{closing},\n{me}"
+      },
+      "update": {
+        "subject": "Una breve novedad[[ sobre «{topic}»]]",
+        "formal": "{greeting}\n\nDesde nuestra conversación del {date}[[ ({place})]] han pasado muchas cosas. [[Sobre «{topic}»: ]][Añade aquí una o dos frases sobre lo que has hecho desde entonces.]\n\nMuchas gracias de nuevo por su tiempo y sus consejos.\n\n{closing},\n{me}",
+        "casual": "{greeting}\n\ndesde nuestra charla del {date}[[ ({place})]] han pasado muchas cosas. [[Sobre «{topic}»: ]][Añade aquí una o dos frases sobre lo que has hecho desde entonces.]\n\nGracias otra vez por tu tiempo y tus consejos.\n\n{closing},\n{me}"
+      }
+    }
+  },
+
+  "ar": {
+    "label": "العربية",
+    "greeting": {
+      "formal_f": "السيدة [[{title} {last}||{last}]] المحترمة،",
+      "formal_m": "السيد [[{title} {last}||{last}]] المحترم،",
+      "formal_n": "السيد/السيدة {full} المحترم/ة،",
+      "casual": "مرحباً {first}،"
+    },
+    "closing": { "formal": "مع خالص التقدير", "casual": "مع تحياتي" },
+    "templates": {
+      "thanks": {
+        "subject": "شكراً على اللقاء بتاريخ {date}",
+        "formal": "{greeting}\n\nأشكركم جزيل الشكر على اللقاء الذي جمعنا بتاريخ {date}[[ ({place})]]. [[أعجبني بشكل خاص ما ذكرتموه حول «{topic}». ]]لقد استفدت كثيراً من حديثنا.\n\n[[كما اتفقنا: {next}.\n\n]]يسعدني أن نبقى على تواصل.\n\n{closing}،\n{me}",
+        "casual": "{greeting}\n\nشكراً لك على اللقاء بتاريخ {date}[[ ({place})]]! [[أعجبني كثيراً ما قلته عن «{topic}». ]]لقد استفدت كثيراً من حديثنا.\n\n[[كما اتفقنا: {next}.\n\n]]دعنا نبقى على تواصل!\n\n{closing}،\n{me}"
+      },
+      "request": {
+        "subject": "طلب: مقابلة قصيرة[[ حول «{topic}»]]",
+        "formal": "{greeting}\n\nالتقينا بتاريخ {date}[[ ({place})]]. [[ما زال موضوع «{topic}» يشغل تفكيري. ]]هل يمكنني أن أطلب منكم مقابلة قصيرة مدتها نحو 15 دقيقة، حضورياً أو عبر مكالمة فيديو؟\n\n[[طلبي: {next}.\n\n]]يمكنني التكيّف مع جدولكم.\n\n{closing}،\n{me}",
+        "casual": "{greeting}\n\nالتقينا بتاريخ {date}[[ ({place})]]. [[ما زال موضوع «{topic}» يشغل تفكيري. ]]هل يناسبك حديث قصير مدته نحو 15 دقيقة، حضورياً أو عبر مكالمة فيديو؟\n\n[[ما أودّ طلبه: {next}.\n\n]]يمكنني التكيّف مع وقتك.\n\n{closing}،\n{me}"
+      },
+      "nudge": {
+        "subject": "متابعة قصيرة[[ بخصوص «{topic}»]]",
+        "formal": "{greeting}\n\nأردت أن أتواصل معكم مرة أخرى باختصار، تحسباً لأن تكون رسالتي السابقة قد فاتتكم. تحدثنا بتاريخ {date}[[ ({place})]].\n\n[[طلبي: {next}.\n\n]]يسعدني أن أتلقى رداً قصيراً. وإن لم يكن الوقت مناسباً الآن، فلا بأس بذلك إطلاقاً.\n\n{closing}،\n{me}",
+        "casual": "{greeting}\n\nأردت أن أتواصل معك مرة أخرى باختصار، تحسباً لأن تكون رسالتي السابقة قد فاتتك. تحدثنا بتاريخ {date}[[ ({place})]].\n\n[[ما أودّ طلبه: {next}.\n\n]]يسعدني أن أتلقى رداً قصيراً. وإن لم يكن الوقت مناسباً الآن، فلا مشكلة إطلاقاً.\n\n{closing}،\n{me}"
+      },
+      "update": {
+        "subject": "مستجدات قصيرة[[ بخصوص «{topic}»]]",
+        "formal": "{greeting}\n\nحدث الكثير منذ لقائنا بتاريخ {date}[[ ({place})]]. [[بخصوص «{topic}»: ]][أضف هنا جملة أو جملتين عمّا قمت به منذ ذلك الحين.]\n\nأكرر شكري على وقتكم وتوجيهاتكم.\n\n{closing}،\n{me}",
+        "casual": "{greeting}\n\nحدث الكثير منذ حديثنا بتاريخ {date}[[ ({place})]]. [[بخصوص «{topic}»: ]][أضف هنا جملة أو جملتين عمّا قمت به منذ ذلك الحين.]\n\nشكراً مرة أخرى على وقتك ونصائحك.\n\n{closing}،\n{me}"
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "label": "Deutsch",
+    "locale": "de_DE",
+    "dir": "ltr",
+    "switch_label": "Auf Deutsch wechseln"
+  },
+
+  "seo": {
+    "title": "Adam J. O. – Student, neugierig auf Neues",
+    "description": "Hi, ich bin Adam: Abitur 2026, Studium gestartet und auf der Suche nach Menschen, von denen ich lernen kann. Schreib mir für Projekte, Ideen, Praktika oder zum Kennenlernen.",
+    "og_title": "Adam J. O. – Hi, schön, dass du da bist",
+    "og_description": "Student, neugierig auf Neues – und auf der Suche nach Menschen, von denen ich lernen kann.",
+    "og_alt": "Adam J. O."
+  },
+
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "brand_aria": "Adam J. O. – zum Seitenanfang",
+    "brand_home_aria": "Adam J. O. – zur Startseite",
+    "nav_aria": "Hauptnavigation",
+    "lang_aria": "Sprache wählen",
+    "menu_open": "Menü öffnen",
+    "write": "Schreib mir",
+    "home": "Zur Startseite",
+    "back_home": "Zurück zur Startseite",
+    "to_top": "Nach oben",
+    "legal_aria": "Rechtliches",
+    "and": "und",
+    "lang_names": { "de": "Deutsch", "en": "Englisch", "es": "Spanisch", "ar": "Arabisch" },
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "linkedin": "LinkedIn"
+  },
+
+  "nav": {
+    "about": "Über mich",
+    "built": "Selbst gebaut",
+    "looking": "Was ich suche",
+    "travel": "Unterwegs",
+    "contact": "Kontakt"
+  },
+
+  "hero": {
+    "eyebrow": "Abitur 2026 · Studium gestartet",
+    "eyebrow_more": " · offen für Neues",
+    "hi": "Hi, ich bin",
+    "lead": "Ich stehe noch ganz am Anfang – und genau das gefällt mir. Ich suche Menschen, von denen ich lernen kann und mit denen ich etwas bewegen kann: bei Projekten, Ideen oder meinem ersten Job.",
+    "linkedin_btn": "Auf LinkedIn vernetzen"
+  },
+
+  "profile": {
+    "title": "Kurzprofil",
+    "photo_alt": "Foto von Adam J. O.",
+    "location_label": "Standort",
+    "rows": [
+      { "k": "Name", "v": "Adam J. O." },
+      { "k": "Abitur", "v": "2026" },
+      { "k": "Studium", "v": "gestartet 2026" },
+      { "k": "Sprachen", "v": "Spanisch, Arabisch, Deutsch, Englisch" },
+      { "k": "Offen für", "v": "Praktika, Werkstudentenjobs, Projekte, Ideen und Austausch" },
+      { "k": "Leidenschaft", "v": "Reisen" }
+    ]
+  },
+
+  "about": {
+    "kicker": "Über mich",
+    "title": "Frisch am Start\u00a0– und ziemlich neugierig.",
+    "paragraphs": [
+      "Ich bin Adam. 2026 habe ich mein Abitur gemacht und danach mit dem Studium angefangen. Eine lange Liste an Stationen habe ich noch nicht – dafür eine klare Haltung: Ich will lernen, mich ausprobieren und Verantwortung übernehmen, sobald mir jemand die Chance gibt.",
+      "Mir geht es dabei nicht um den perfekten Lebenslauf, sondern um die richtigen Menschen: Leute, die ihr Wissen teilen, gute Fragen stellen und Lust haben, etwas Neues anzupacken."
+    ],
+    "expect_title": "Das kannst du von mir erwarten",
+    "traits": [
+      { "title": "Ehrgeiz", "text": "Ich setze mir Ziele und bleibe dran, auch wenn es mal anstrengend wird." },
+      { "title": "Offenheit", "text": "Ich höre zu, frage nach und nehme Feedback ernst." },
+      { "title": "Lust auf Neues", "text": "Neues Thema, neues Team, neuer Ort? Ich bin gern dabei und finde mich schnell rein." }
+    ],
+    "path_title": "Mein Weg bisher",
+    "timeline": [
+      { "time": "2026", "datetime": "2026", "title": "Abitur", "text": "Schule abgeschlossen." },
+      { "time": "2026", "datetime": "2026", "title": "Studium gestartet", "text": "Neue Themen, neue Leute, ganz viel Neues." },
+      { "time": "Jetzt", "title": "Kontakte knüpfen", "text": "Ich suche erste Erfahrungen aus der Praxis – und Menschen, von denen ich lernen kann." },
+      { "time": "Als Nächstes", "next": true, "title": "Vielleicht mit dir?", "text": "Schreib mir, wenn du eine Idee hast." }
+    ]
+  },
+
+  "looking": {
+    "kicker": "Was ich suche",
+    "title": "Hier freue ich mich über deine Nachricht.",
+    "lead": "Du musst nichts Perfektes mitbringen – ein paar Sätze reichen. Bei diesen vier Dingen bin ich besonders gern dabei:",
+    "items": [
+      { "topic": "job", "title": "Praktikum, Werkstudentenjob oder Nebenjob", "text": "Ich bin motiviert, lerne schnell und packe mit an." },
+      { "topic": "projekt", "title": "Ein Projekt oder eine Idee", "text": "Ob klein oder groß: Wenn etwas Neues entsteht, bin ich gern dabei." },
+      { "topic": "austausch", "title": "Austausch und Tipps", "text": "Du hast Erfahrung und teilst sie gern? Ich höre zu, frage nach und lerne dazu." },
+      { "topic": "hallo", "title": "Einfach kennenlernen", "text": "Ein kurzer Chat reicht. Ich freue mich über neue Kontakte." }
+    ]
+  },
+
+  "travel": {
+    "kicker": "Unterwegs",
+    "title": "Ich bin gern unterwegs.",
+    "text": "Reisen ist meine große Leidenschaft. Neue Orte, andere Sichtweisen, spontane Begegnungen – dabei lerne ich Dinge, die in keinem Lehrbuch stehen.",
+    "visited_title": "Schon dort gewesen",
+    "countries": ["Spanien", "Marokko", "Deutschland", "Frankreich", "Tschechien", "Niederlande"],
+    "note": "Du hast einen Geheimtipp oder erzählst gern von deinen Reisen? Schreib mir, ich freue mich drauf.",
+    "route_label": "Wohin als Nächstes?"
+  },
+
+  "contact": {
+    "kicker": "Kontakt",
+    "title": "Schreib mir einfach.",
+    "lead": "Egal ob Projekt, Idee, Job oder einfach Hallo: Ich freue mich über jede Nachricht und antworte so schnell ich kann.",
+    "alt": "Oder melde dich direkt auf LinkedIn:",
+    "linkedin_btn": "Zu meinem LinkedIn-Profil"
+  },
+
+  "form": {
+    "name": "Dein Name",
+    "email": "Deine E-Mail",
+    "topic": "Worum geht es?",
+    "topics": [
+      { "value": "hallo", "label": "Einfach hallo sagen" },
+      { "value": "job", "label": "Praktikum, Job oder Werkstudent" },
+      { "value": "projekt", "label": "Projekt oder Idee" },
+      { "value": "austausch", "label": "Austausch und Tipps" }
+    ],
+    "message": "Deine Nachricht",
+    "trap": "Bitte leer lassen",
+    "submit": "Nachricht senden",
+    "note_before": "Mit dem Absenden stimmst du zu, dass ich deine Angaben zur Bearbeitung deiner Anfrage speichere. Mehr dazu in der ",
+    "note_link": "Datenschutzerklärung",
+    "note_after": ".",
+    "noscript": "Für das Formular brauchst du JavaScript.",
+    "noscript_linkedin": "Für das Formular brauchst du JavaScript. Schreib mir sonst gern auf LinkedIn."
+  },
+
+  "built": {
+    "kicker": "Selbst gebaut",
+    "title": "Mein Netzwerk-Notizbuch",
+    "text": "Nach einem guten Gespräch vergisst man schnell, sich zu melden. Deshalb habe ich ein Notizbuch gebaut: wer, wo, worüber und wann ich nachfassen will. Dazu Nachrichten-Vorlagen auf {langs}. Du kannst es selbst ausprobieren.",
+    "facts": ["Kein Konto", "Bleibt auf deinem Gerät", "Nichts wird gesendet"],
+    "button": "Ausprobieren",
+    "more": "Wie es funktioniert"
+  },
+
+  "notebook": {
+    "seo_title": "Netzwerk-Notizbuch",
+    "seo_description": "Ein Notizbuch für nach jedem Gespräch: wer, wo, worüber und wann du nachfassen willst, mit Nachrichten-Vorlagen in mehreren Sprachen. Ohne Konto, die Einträge bleiben auf deinem Gerät.",
+    "kicker": "Selbst gebaut",
+    "title": "Netzwerk-Notizbuch",
+    "lead": "Halte nach jedem Gespräch fest, wer, wo und worüber, und wann du dich melden willst. Dazu Nachrichten-Vorlagen auf {langs}.",
+    "facts": ["Kein Konto", "Bleibt auf diesem Gerät", "Nichts wird gesendet"],
+    "noscript": "Das Notizbuch braucht JavaScript. Es läuft komplett in deinem Browser.",
+    "tool_title": "Notizbuch",
+    "stats_aria": "Übersicht",
+    "stats": { "due": "Jetzt fällig", "week": "In 7 Tagen", "all": "Kontakte" },
+    "add": "Neuer Kontakt",
+    "groups": { "due": "Jetzt fällig", "soon": "Demnächst", "none": "Ohne Termin" },
+    "empty": {
+      "title": "Noch keine Kontakte",
+      "text": "Nach dem nächsten guten Gespräch legst du hier einen Kontakt an. Willst du erst sehen, wie es aussieht? Dann lade ein paar Beispiele.",
+      "add": "Ersten Kontakt anlegen",
+      "examples": "Beispiele laden"
+    },
+    "card": {
+      "message": "Nachricht",
+      "done": "Nachgefasst",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "topic": "Thema",
+      "next": "Nächster Schritt",
+      "notes": "Notizen",
+      "example": "Beispiel"
+    },
+    "types": [
+      { "value": "prof", "label": "Professor/in oder Dozent/in" },
+      { "value": "company", "label": "Firma oder Recruiting" },
+      { "value": "student", "label": "Studierende" },
+      { "value": "founder", "label": "Gründer/in" },
+      { "value": "other", "label": "Sonstige" }
+    ],
+    "salutations": [
+      { "value": "n", "label": "Neutral" },
+      { "value": "f", "label": "Frau" },
+      { "value": "m", "label": "Herr" }
+    ],
+    "tones": [
+      { "value": "formal", "label": "Förmlich (Sie)" },
+      { "value": "casual", "label": "Locker (du)" }
+    ],
+    "form": {
+      "add_title": "Neuer Kontakt",
+      "edit_title": "Kontakt bearbeiten",
+      "close": "Schließen",
+      "first": "Vorname",
+      "last": "Nachname",
+      "title": "Titel (optional)",
+      "title_hint": "z. B. Prof. Dr.",
+      "salutation": "Anrede in der Nachricht",
+      "type": "Wer ist das?",
+      "met": "Wann habt ihr euch getroffen?",
+      "place": "Wo?",
+      "place_hint": "z. B. Karrieremesse oder Sprechstunde",
+      "topic": "Worüber habt ihr gesprochen?",
+      "topic_hint": "Kurz, als Stichwort. Es landet in der Nachricht.",
+      "next": "Vereinbarter nächster Schritt",
+      "next_hint": "z. B. Ich schicke meinen Lebenslauf",
+      "due": "Nachfassen am",
+      "lang": "Sprache der Nachricht",
+      "tone": "Ton",
+      "notes": "Private Notizen",
+      "notes_hint": "Nur für dich. Das kommt nie in eine Nachricht.",
+      "save": "Speichern",
+      "cancel": "Abbrechen"
+    },
+    "msg": {
+      "title": "Nachricht vorbereiten",
+      "for": "Für",
+      "template": "Anlass",
+      "lang": "Sprache",
+      "tone": "Ton",
+      "me": "Dein Name für die Unterschrift",
+      "me_missing": "Dein Name",
+      "subject": "Betreff",
+      "text": "Dein Entwurf",
+      "hint": "Das ist ein Entwurf. Lies ihn durch und ändere ihn, bis er nach dir klingt. Stellen in [eckigen Klammern] musst du selbst ergänzen. Wenn du Anlass, Sprache oder Ton änderst, wird der Text neu erzeugt.",
+      "copy_subject": "Betreff kopieren",
+      "copy_text": "Text kopieren",
+      "close": "Schließen",
+      "draft": "Entwurf, noch nicht geprüft",
+      "templates": [
+        { "value": "thanks", "label": "Danke nach dem Gespräch" },
+        { "value": "request", "label": "Um ein Gespräch bitten" },
+        { "value": "nudge", "label": "Freundlich nachfragen" },
+        { "value": "update", "label": "Kurzes Update geben" }
+      ]
+    },
+    "reminder": {
+      "title": "Nachgefasst",
+      "text": "Wann soll dich das Notizbuch wieder an diese Person erinnern?",
+      "never": "Nicht mehr",
+      "week": "In 1 Woche",
+      "month": "In 1 Monat",
+      "quarter": "In 3 Monaten",
+      "cancel": "Abbrechen"
+    },
+    "confirm": {
+      "title": "Alles löschen?",
+      "text": "Alle Kontakte und Notizen auf diesem Gerät werden gelöscht. Das lässt sich nicht rückgängig machen. Sichere vorher eine Datei, wenn du etwas behalten willst.",
+      "yes": "Ja, alles löschen",
+      "no": "Abbrechen"
+    },
+    "made": "Das Notizbuch ist mit KI-Unterstützung entstanden. Die Auswahl der Funktionen, die Tests und die Prüfung der Sicherheit habe ich selbst begleitet, und ich kann erklären, wie es funktioniert.",
+    "data": {
+      "title": "Deine Daten",
+      "text": "Alles liegt nur in diesem Browser. Sichere ab und zu eine Datei. Mit ihr kannst du später oder auf einem anderen Gerät weitermachen.",
+      "backup": "Datei sichern",
+      "restore": "Datei wiederherstellen",
+      "examples_remove": "Beispiele entfernen",
+      "delete_all": "Alles löschen"
+    },
+    "how": {
+      "title": "So funktioniert es",
+      "items": [
+        "Nach einem Gespräch legst du einen Kontakt an: Name, wo, worüber, was ihr vereinbart habt und wann du dich melden willst.",
+        "Das Notizbuch zeigt dir, bei wem es jetzt Zeit ist. Mit einem Klick entsteht ein Nachrichten-Entwurf in der Sprache und im Ton, die du wählst.",
+        "Du liest den Entwurf, änderst ihn und kopierst ihn in dein Mail-Programm oder deine Nachrichten-App. Gesendet wird von dir, nie vom Notizbuch."
+      ]
+    },
+    "safe": {
+      "title": "Warum das sicher ist",
+      "items": [
+        "Alles bleibt auf diesem Gerät. Die Einträge liegen im lokalen Speicher deines Browsers. Es gibt kein Konto und keinen Server, der sie bekommt.",
+        "Diese Seite enthält keinen Code, der Daten verschickt. Zusätzlich verbietet der Browser ihr Verbindungen nach außen im Hintergrund, auch das Laden fremder Skripte, Bilder und Schriften. Das kannst du in den Entwickler-Werkzeugen deines Browsers nachprüfen.",
+        "Alles, was du eintippst oder aus einer Datei lädst, wird nur als Text angezeigt und nie als Code ausgeführt.",
+        "Geladene Sicherungsdateien werden geprüft. Es zählen nur bekannte Felder mit begrenzter Länge, höchstens 500 Kontakte. Alles andere wird verworfen.",
+        "Die Seite setzt keine Cookies und nutzt keine Analyse."
+      ]
+    },
+    "limits": {
+      "title": "Was es nicht kann",
+      "items": [
+        "Löschst du die Daten deines Browsers oder wechselst das Gerät, sind die Einträge weg. Sichere deshalb ab und zu eine Datei.",
+        "Die Einträge sind nicht verschlüsselt. Wer dein entsperrtes Gerät oder dein Browser-Profil benutzen kann, kann sie lesen.",
+        "Es versendet nichts und meldet sich nicht von allein. Du siehst die Fälligkeiten, wenn du das Notizbuch öffnest.",
+        "Schreib nur auf, was du den Menschen auch zeigen könntest."
+      ]
+    },
+    "js": {
+      "saved": "Gespeichert.",
+      "deleted": "Kontakt gelöscht.",
+      "undo": "Rückgängig",
+      "copied": "Kopiert.",
+      "copyFailed": "Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn von Hand.",
+      "backupDone": "Sicherung heruntergeladen.",
+      "restoreOk": "Wiederhergestellt: {n} Kontakte.",
+      "restoreSkipped": "{n} ungültige Einträge wurden übersprungen.",
+      "restoreBad": "Diese Datei ist keine gültige Sicherung des Notizbuchs.",
+      "restoreBig": "Die Datei ist zu groß (höchstens 1 MB).",
+      "storageOff": "Dein Browser speichert hier nichts dauerhaft (zum Beispiel im privaten Modus). Deine Einträge gehen verloren, sobald du die Seite schließt. Sichere sie vorher als Datei.",
+      "storageFull": "Der Speicher deines Browsers ist voll. Sichere deine Daten als Datei und lösche alte Einträge.",
+      "storageBroken": "Die gespeicherten Daten waren beschädigt. Eine Kopie wurde zur Sicherheit aufgehoben, das Notizbuch startet leer.",
+      "limit": "Es sind höchstens {n} Kontakte möglich.",
+      "errName": "Bitte gib einen Vor- oder Nachnamen ein.",
+      "errDate": "Bitte gib ein gültiges Datum ein.",
+      "dueToday": "heute fällig",
+      "dueIn_one": "in {n} Tag fällig",
+      "dueIn_other": "in {n} Tagen fällig",
+      "late_one": "seit {n} Tag überfällig",
+      "late_other": "seit {n} Tagen überfällig",
+      "noDue": "kein Termin",
+      "met": "getroffen am {date}",
+      "forContact": "Für {name}",
+      "deletedAll": "Alles gelöscht.",
+      "examplesLoaded": "Beispiele geladen. Sie sind als Beispiel markiert.",
+      "examplesRemoved": "Beispiele entfernt.",
+      "doneSaved": "Notiert.",
+      "draftSuffix": " (Entwurf)"
+    }
+  },
+
+  "success": {
+    "title": "Danke",
+    "text": "Deine Nachricht ist angekommen. Ich melde mich so schnell ich kann bei dir."
+  },
+
+  "js": {
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "name": "Wie darf ich dich nennen?",
+    "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "message": "Erzähl mir kurz, worum es geht (mindestens 10 Zeichen).",
+    "sending": "Wird gesendet …",
+    "failed": "Das hat leider nicht geklappt. Bitte versuch es später noch einmal.",
+    "failed_linkedin": "Das hat leider nicht geklappt. Bitte versuch es später noch einmal oder schreib mir auf LinkedIn.",
+    "tooMany": "Das waren gerade viele Nachrichten. Bitte warte ein paar Minuten und versuch es dann erneut."
+  }
+}

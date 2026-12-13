@@ -3,10 +3,12 @@
 //   npm run bauen
 //
 // Dabei passiert:
-//  - Es werden nur die Dateien der Webseite kopiert: kein Server, keine Schlüssel, keine Nachrichten.
+//  - Die Seiten werden aus vorlagen/ und texte/ frisch zusammengesetzt. Es kommen nur geprüfte Sprachen hinein.
+//  - Es werden nur die Dateien der Webseite kopiert: kein Server, keine Schlüssel, keine Nachrichten, keine Textdateien.
+//    Was ausgeliefert werden darf, steht in oeffentlich.js (dieselbe Liste wie beim Server).
 //  - Die Platzhalter __ORIGIN__ und __FORMULAR__ werden durch deine echten Adressen ersetzt.
 //  - Die Sicherheitsregeln (Content-Security-Policy) kommen als Meta-Tag in jede Seite,
-//    weil GitHub Pages keine eigenen Header erlaubt.
+//    weil GitHub Pages keine eigenen Header erlaubt. Jede Seite bekommt ihre eigene Regel.
 //
 // Den Ordner docs/ kannst du jederzeit löschen. Er wird bei jedem Bauen neu erzeugt.
 
@@ -14,11 +16,14 @@
 
 const fs = require('fs');
 const path = require('path');
+const seiten = require('./seiten.js');
+const pub = require('./oeffentlich.js');
 
 const ROOT = __dirname;
-const PAGES = ['index.html', 'en/index.html', 'impressum.html', 'datenschutz.html'];
-const FILES = ['style.css', 'script.js', 'boot.js'];
-const FOLDERS = { bilder: /^[A-Za-z0-9_-][A-Za-z0-9._-]*\.(svg|png|jpe?g|webp|avif|ico)$/, schriften: /^[A-Za-z0-9_-][A-Za-z0-9._-]*\.(woff2|txt)$/ };
+const FOLDERS = {
+  bilder: /^[A-Za-z0-9_-][A-Za-z0-9._-]*\.(svg|png|jpe?g|webp|avif|ico)$/,
+  schriften: /^[A-Za-z0-9_-][A-Za-z0-9._-]*\.(woff2|txt)$/
+};
 
 // Liest alle Einstellungen (aus .env bzw. Umgebung) und leitet die Adressen daraus ab
 function settings(env = process.env) {
@@ -31,23 +36,13 @@ function settings(env = process.env) {
   return { repo, origin, form, out };
 }
 
-// Sicherheitsregeln für die Seite. "connect-src" erlaubt genau eine fremde Adresse: dein Formular.
-function policy(form) {
+// Setzt die Adressen ein und fügt die Sicherheitsregel dieser Seite als Meta-Tag ein
+function transform(html, rel, { origin, form }) {
   const formOrigin = /^https?:\/\//.test(form) ? new URL(form).origin : '';
-  return [
-    "default-src 'none'", "img-src 'self'", "style-src 'self'", "script-src 'self'", "font-src 'self'",
-    `connect-src 'self'${formOrigin ? ` ${formOrigin}` : ''}`,
-    "form-action 'self'", "base-uri 'none'", "object-src 'none'"
-  ].join('; ');
-}
-
-function transform(html, { origin, form }) {
-  return html
+  return seiten.finalize(html, { origin, form })
     .replace(/[ \t]*<!--[\s\S]*?-->[ \t]*\n?/g, '')        // meine Hinweise an dich gehören nicht in die fertige Seite
-    .replaceAll('__ORIGIN__', origin)
-    .replaceAll('__FORMULAR__', form)
     .replace('<meta charset="utf-8">',
-      `<meta charset="utf-8">\n  <meta http-equiv="Content-Security-Policy" content="${policy(form)}">\n  <meta name="referrer" content="no-referrer">`);
+      `<meta charset="utf-8">\n  <meta http-equiv="Content-Security-Policy" content="${pub.policy(rel, { formOrigin })}">\n  <meta name="referrer" content="no-referrer">`);
 }
 
 function build(env = process.env) {
@@ -57,17 +52,24 @@ function build(env = process.env) {
   if (!/^docs[\w-]*$/.test(path.basename(s.out)) || s.out === ROOT || ROOT.startsWith(s.out + path.sep)) {
     throw new Error(`Der Ordner ${s.out} ist nicht erlaubt (er muss "docs" heißen).`);
   }
+
+  // Zuerst zusammensetzen: Stimmt etwas nicht, bricht das Bauen ab, bevor irgendetwas gelöscht wird.
+  const result = seiten.renderAll({ mode: 'public', origin: s.origin });
+
   fs.rmSync(s.out, { recursive: true, force: true });
   fs.mkdirSync(s.out, { recursive: true });
 
   let count = 0;
-  for (const page of PAGES) {
-    const target = path.join(s.out, page);
+  for (const [rel, content] of result.files) {
+    const target = path.join(s.out, rel);
     fs.mkdirSync(path.dirname(target), { recursive: true });
-    fs.writeFileSync(target, transform(fs.readFileSync(path.join(ROOT, page), 'utf8'), s));
+    fs.writeFileSync(target, rel.endsWith('.html') ? transform(content, rel, s) : content);
     count++;
   }
-  for (const file of FILES) { fs.copyFileSync(path.join(ROOT, file), path.join(s.out, file)); count++; }
+  for (const file of pub.sharedFiles().filter((f) => /\.(css|js)$/.test(f))) {
+    fs.copyFileSync(path.join(ROOT, file), path.join(s.out, file));
+    count++;
+  }
   for (const [folder, pattern] of Object.entries(FOLDERS)) {
     fs.mkdirSync(path.join(s.out, folder), { recursive: true });
     for (const file of fs.readdirSync(path.join(ROOT, folder))) {
@@ -79,8 +81,13 @@ function build(env = process.env) {
   fs.writeFileSync(path.join(s.out, '.nojekyll'), '');   // GitHub soll die Dateien unverändert ausliefern
 
   const warnings = [];
+  const cfg = result.cfg;
   if (!s.origin) warnings.push('Die Adresse der Seite fehlt (GITHUB_REPO). Die Vorschau-Karte für LinkedIn funktioniert so nicht.');
   if (!s.form) warnings.push('Die Formular-Adresse fehlt (NGROK_DOMAIN). Das Formular kann so nichts senden.');
+  if (!cfg.linkedin) warnings.push('Dein LinkedIn-Link fehlt (einstellungen.json). Die Seite zeigt deshalb keine LinkedIn-Knöpfe.');
+  if (!cfg.rechtliches.geprueft) warnings.push('Impressum und Datenschutz sind noch Vorlagen (einstellungen.json, "rechtliches"). Vor dem Veröffentlichen ausfüllen und prüfen.');
+  const hidden = Object.entries(cfg.sprachen).filter(([, ok]) => !ok).map(([code]) => code);
+  if (hidden.length) warnings.push(`Nicht veröffentlicht (Entwurf oder nicht vorhanden): ${hidden.join(', ')}.`);
   return { ...s, count, warnings };
 }
 

@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "label": "English",
+    "locale": "en_US",
+    "dir": "ltr",
+    "switch_label": "Switch to English"
+  },
+
+  "seo": {
+    "title": "Adam J. O. – Student, curious about everything new",
+    "description": "Hi, I'm Adam: finished school in 2026, started university and looking for people I can learn from. Write to me about projects, ideas, internships or just to get to know each other.",
+    "og_title": "Adam J. O. – Hi, great to see you here",
+    "og_description": "Student, curious about everything new – and looking for people I can learn from.",
+    "og_alt": "Adam J. O."
+  },
+
+  "ui": {
+    "skip": "Skip to content",
+    "brand_aria": "Adam J. O. – back to top",
+    "brand_home_aria": "Adam J. O. – to the home page",
+    "nav_aria": "Main navigation",
+    "lang_aria": "Choose language",
+    "menu_open": "Open menu",
+    "write": "Write to me",
+    "home": "Home page",
+    "back_home": "Back to the home page",
+    "to_top": "Back to top",
+    "legal_aria": "Legal",
+    "and": "and",
+    "lang_names": { "de": "German", "en": "English", "es": "Spanish", "ar": "Arabic" },
+    "impressum": "Legal notice (Impressum)",
+    "datenschutz": "Privacy (Datenschutz)",
+    "linkedin": "LinkedIn"
+  },
+
+  "nav": {
+    "about": "About me",
+    "built": "Built by me",
+    "looking": "What I'm looking for",
+    "travel": "On the road",
+    "contact": "Contact"
+  },
+
+  "hero": {
+    "eyebrow": "School finished 2026 · University started",
+    "eyebrow_more": " · open to new things",
+    "hi": "Hi, I'm",
+    "lead": "I'm just getting started – and I like that. I'm looking for people I can learn from and build things with: projects, ideas or my first job.",
+    "linkedin_btn": "Connect on LinkedIn"
+  },
+
+  "profile": {
+    "title": "At a glance",
+    "photo_alt": "Photo of Adam J. O.",
+    "location_label": "Based in",
+    "rows": [
+      { "k": "Name", "v": "Adam J. O." },
+      { "k": "School", "v": "Abitur 2026 (German high-school diploma)" },
+      { "k": "Studies", "v": "started in 2026" },
+      { "k": "Languages", "v": "Spanish, Arabic, German, English" },
+      { "k": "Open to", "v": "Internships, working-student jobs, projects, ideas and exchange" },
+      { "k": "Passion", "v": "Travelling" }
+    ]
+  },
+
+  "about": {
+    "kicker": "About me",
+    "title": "Fresh start\u00a0– and quite curious.",
+    "paragraphs": [
+      "I'm Adam. I finished school with my Abitur in 2026 and started university right after. I don't have a long list of stations yet – but I do have a clear attitude: I want to learn, try things out and take on responsibility as soon as someone gives me the chance.",
+      "It's not about the perfect CV for me, it's about the right people: people who share what they know, ask good questions and enjoy tackling something new."
+    ],
+    "expect_title": "What you can expect from me",
+    "traits": [
+      { "title": "Ambition", "text": "I set goals and stick with them, even when it gets tough." },
+      { "title": "Openness", "text": "I listen, ask questions and take feedback seriously." },
+      { "title": "Appetite for the new", "text": "New topic, new team, new place? I'm happy to jump in and get up to speed quickly." }
+    ],
+    "path_title": "My path so far",
+    "timeline": [
+      { "time": "2026", "datetime": "2026", "title": "Abitur", "text": "Finished school." },
+      { "time": "2026", "datetime": "2026", "title": "Started university", "text": "New topics, new people, lots of new things." },
+      { "time": "Now", "title": "Building a network", "text": "I'm looking for first hands-on experience – and people I can learn from." },
+      { "time": "Next", "next": true, "title": "Maybe with you?", "text": "Write to me if you have an idea." }
+    ]
+  },
+
+  "looking": {
+    "kicker": "What I'm looking for",
+    "title": "I'd love to hear from you.",
+    "lead": "You don't have to bring anything perfect – a few sentences are enough. These are the four things I'm especially happy to talk about:",
+    "items": [
+      { "topic": "job", "title": "Internship, working-student job or side job", "text": "I'm motivated, a quick learner and happy to roll up my sleeves." },
+      { "topic": "projekt", "title": "A project or an idea", "text": "Big or small: if something new is being built, I'd love to be part of it." },
+      { "topic": "austausch", "title": "Exchange and advice", "text": "You have experience and like sharing it? I listen, ask questions and learn." },
+      { "topic": "hallo", "title": "Just getting to know each other", "text": "A short chat is enough. I enjoy meeting new people." }
+    ]
+  },
+
+  "travel": {
+    "kicker": "On the road",
+    "title": "I love being on the road.",
+    "text": "Travelling is my big passion. New places, different perspectives, spontaneous encounters – on the road I learn things that aren't in any textbook.",
+    "visited_title": "Places I've been",
+    "countries": ["Spain", "Morocco", "Germany", "France", "Czechia", "The Netherlands"],
+    "note": "Got a hidden gem, or like talking about your own travels? Write to me, I'd love that.",
+    "route_label": "Where to next?"
+  },
+
+  "contact": {
+    "kicker": "Contact",
+    "title": "Just write to me.",
+    "lead": "Whether it's a project, an idea, a job or simply hello: I'm happy about every message and reply as soon as I can.",
+    "alt": "Or reach out directly on LinkedIn:",
+    "linkedin_btn": "Go to my LinkedIn profile"
+  },
+
+  "form": {
+    "name": "Your name",
+    "email": "Your email",
+    "topic": "What is it about?",
+    "topics": [
+      { "value": "hallo", "label": "Just saying hello" },
+      { "value": "job", "label": "Internship, job or working student" },
+      { "value": "projekt", "label": "Project or idea" },
+      { "value": "austausch", "label": "Exchange and advice" }
+    ],
+    "message": "Your message",
+    "trap": "Please leave empty",
+    "submit": "Send message",
+    "note_before": "By submitting, you agree that I store your details to handle your request. More in the ",
+    "note_link": "privacy policy",
+    "note_after": " (in German).",
+    "noscript": "The form needs JavaScript.",
+    "noscript_linkedin": "The form needs JavaScript. Otherwise, feel free to write to me on LinkedIn."
+  },
+
+  "built": {
+    "kicker": "Built by me",
+    "title": "My network notebook",
+    "text": "After a good conversation it's easy to forget to follow up. So I built a notebook: who, where, what about, and when I want to get back in touch. Plus message templates in {langs}. You can try it yourself.",
+    "facts": ["No account", "Stays on your device", "Nothing is sent"],
+    "button": "Try it",
+    "more": "How it works"
+  },
+
+  "notebook": {
+    "seo_title": "Network notebook",
+    "seo_description": "A notebook for after every conversation: who, where, what about and when to follow up, with message templates in several languages. No account, entries stay on your device.",
+    "kicker": "Built by me",
+    "title": "Network notebook",
+    "lead": "After every conversation, note who, where and what about, and when you want to get back in touch. Plus message templates in {langs}.",
+    "facts": ["No account", "Stays on this device", "Nothing is sent"],
+    "noscript": "The notebook needs JavaScript. It runs entirely in your browser.",
+    "tool_title": "Notebook",
+    "stats_aria": "Overview",
+    "stats": { "due": "Due now", "week": "In 7 days", "all": "Contacts" },
+    "add": "New contact",
+    "groups": { "due": "Due now", "soon": "Coming up", "none": "No date" },
+    "empty": {
+      "title": "No contacts yet",
+      "text": "After your next good conversation, add a contact here. Want to see what it looks like first? Load a few examples.",
+      "add": "Add your first contact",
+      "examples": "Load examples"
+    },
+    "card": {
+      "message": "Message",
+      "done": "Followed up",
+      "edit": "Edit",
+      "delete": "Delete",
+      "topic": "Topic",
+      "next": "Next step",
+      "notes": "Notes",
+      "example": "Example"
+    },
+    "types": [
+      { "value": "prof", "label": "Professor or lecturer" },
+      { "value": "company", "label": "Company or recruiting" },
+      { "value": "student", "label": "Students" },
+      { "value": "founder", "label": "Founder" },
+      { "value": "other", "label": "Other" }
+    ],
+    "salutations": [
+      { "value": "n", "label": "Neutral" },
+      { "value": "f", "label": "Ms" },
+      { "value": "m", "label": "Mr" }
+    ],
+    "tones": [
+      { "value": "formal", "label": "Formal" },
+      { "value": "casual", "label": "Casual" }
+    ],
+    "form": {
+      "add_title": "New contact",
+      "edit_title": "Edit contact",
+      "close": "Close",
+      "first": "First name",
+      "last": "Last name",
+      "title": "Title (optional)",
+      "title_hint": "e.g. Prof. Dr.",
+      "salutation": "Salutation in the message",
+      "type": "Who is this?",
+      "met": "When did you meet?",
+      "place": "Where?",
+      "place_hint": "e.g. career fair or office hours",
+      "topic": "What did you talk about?",
+      "topic_hint": "Short, as a keyword. It ends up in the message.",
+      "next": "Agreed next step",
+      "next_hint": "e.g. I will send my CV",
+      "due": "Follow up on",
+      "lang": "Language of the message",
+      "tone": "Tone",
+      "notes": "Private notes",
+      "notes_hint": "Just for you. This never goes into a message.",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "msg": {
+      "title": "Prepare a message",
+      "for": "For",
+      "template": "Occasion",
+      "lang": "Language",
+      "tone": "Tone",
+      "me": "Your name for the signature",
+      "me_missing": "Your name",
+      "subject": "Subject",
+      "text": "Your draft",
+      "hint": "This is a draft. Read it through and change it until it sounds like you. Parts in [square brackets] are for you to fill in. If you change occasion, language or tone, the text is generated again.",
+      "copy_subject": "Copy subject",
+      "copy_text": "Copy text",
+      "close": "Close",
+      "draft": "Draft, not reviewed yet",
+      "templates": [
+        { "value": "thanks", "label": "Thank you after the conversation" },
+        { "value": "request", "label": "Ask for a conversation" },
+        { "value": "nudge", "label": "Friendly follow-up" },
+        { "value": "update", "label": "Give a short update" }
+      ]
+    },
+    "reminder": {
+      "title": "Followed up",
+      "text": "When should the notebook remind you about this person again?",
+      "never": "Not anymore",
+      "week": "In 1 week",
+      "month": "In 1 month",
+      "quarter": "In 3 months",
+      "cancel": "Cancel"
+    },
+    "confirm": {
+      "title": "Delete everything?",
+      "text": "All contacts and notes on this device will be deleted. This cannot be undone. If you want to keep something, save a file first.",
+      "yes": "Yes, delete everything",
+      "no": "Cancel"
+    },
+    "made": "The notebook was built with AI assistance. I chose the features and followed the testing and the security checks myself, and I can explain how it works.",
+    "data": {
+      "title": "Your data",
+      "text": "Everything is stored only in this browser. Save a file now and then. With it you can continue later or on another device.",
+      "backup": "Save a file",
+      "restore": "Restore from a file",
+      "examples_remove": "Remove examples",
+      "delete_all": "Delete everything"
+    },
+    "how": {
+      "title": "How it works",
+      "items": [
+        "After a conversation you add a contact: name, where, what about, what you agreed and when you want to get back in touch.",
+        "The notebook shows you who is due now. One click creates a message draft in the language and tone you choose.",
+        "You read the draft, change it and copy it into your mail program or messaging app. You send it, never the notebook."
+      ]
+    },
+    "safe": {
+      "title": "Why this is safe",
+      "items": [
+        "Everything stays on this device. The entries live in your browser's local storage. There is no account and no server that receives them.",
+        "This page contains no code that sends data. In addition, your browser forbids it from making connections to the outside in the background, including loading foreign scripts, images and fonts. You can check this in your browser's developer tools.",
+        "Everything you type or load from a file is only displayed as text and never executed as code.",
+        "Backup files you load are checked. Only known fields with limited length count, at most 500 contacts. Everything else is discarded.",
+        "The page sets no cookies and uses no analytics."
+      ]
+    },
+    "limits": {
+      "title": "What it cannot do",
+      "items": [
+        "If you clear your browser's data or switch devices, the entries are gone. So save a file now and then.",
+        "The entries are not encrypted. Anyone who can use your unlocked device or your browser profile can read them.",
+        "It sends nothing and does not remind you on its own. You see what is due when you open the notebook.",
+        "Only write down what you could also show to the person."
+      ]
+    },
+    "js": {
+      "saved": "Saved.",
+      "deleted": "Contact deleted.",
+      "undo": "Undo",
+      "copied": "Copied.",
+      "copyFailed": "Copying did not work. Select the text and copy it by hand.",
+      "backupDone": "Backup downloaded.",
+      "restoreOk": "Restored: {n} contacts.",
+      "restoreSkipped": "{n} invalid entries were skipped.",
+      "restoreBad": "This file is not a valid backup of the notebook.",
+      "restoreBig": "The file is too large (1 MB at most).",
+      "storageOff": "Your browser does not store anything permanently here (for example in private mode). Your entries will be lost as soon as you close the page. Save them as a file first.",
+      "storageFull": "Your browser's storage is full. Save your data as a file and delete old entries.",
+      "storageBroken": "The stored data was damaged. A copy was kept to be safe, and the notebook starts empty.",
+      "limit": "At most {n} contacts are possible.",
+      "errName": "Please enter a first or last name.",
+      "errDate": "Please enter a valid date.",
+      "dueToday": "due today",
+      "dueIn_one": "due in {n} day",
+      "dueIn_other": "due in {n} days",
+      "late_one": "{n} day overdue",
+      "late_other": "{n} days overdue",
+      "noDue": "no date",
+      "met": "met on {date}",
+      "forContact": "For {name}",
+      "deletedAll": "Everything deleted.",
+      "examplesLoaded": "Examples loaded. They are marked as examples.",
+      "examplesRemoved": "Examples removed.",
+      "doneSaved": "Noted.",
+      "draftSuffix": " (draft)"
+    }
+  },
+
+  "success": {
+    "title": "Thanks",
+    "text": "Your message has arrived. I'll get back to you as soon as I can."
+  },
+
+  "js": {
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "name": "What should I call you?",
+    "email": "Please enter a valid email address.",
+    "message": "Tell me briefly what it is about (at least 10 characters).",
+    "sending": "Sending …",
+    "failed": "Sorry, that did not work. Please try again later.",
+    "failed_linkedin": "Sorry, that did not work. Please try again later or write to me on LinkedIn.",
+    "tooMany": "That was a lot of messages in a short time. Please wait a few minutes and try again."
+  }
+}

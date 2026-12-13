@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- AUTOMATISCH ERZEUGT aus vorlagen/ und texte/. Nicht von Hand ändern, sonst gehen die Änderungen beim nächsten Start verloren. Texte ändern: texte/de.json -->
 <html lang="de">
 <head>
   <meta charset="utf-8">
@@ -14,25 +15,28 @@
 </head>
 
 <body>
+  
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
   </svg>
-  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <a class="skip" href="#content">Zum Inhalt springen</a>
 
   <header class="header" data-header>
     <div class="wrap header__inner">
-      <a class="brand" href="./" aria-label="Adam J. O. – zur Startseite">Adam J. O<span>.</span></a>
-      <a class="btn btn--ghost btn--small" href="./">Zur Startseite</a>
+      <a class="brand" href="index.html" aria-label="Adam J. O. – zur Startseite">Adam J. O<span>.</span></a>
+      <a class="btn btn--ghost btn--small" href="index.html">Zur Startseite</a>
     </div>
   </header>
 
-  <main id="inhalt">
+  <main id="content">
+
     <div class="wrap legal">
-      <a class="legal__back" href="./"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Zurück zur Startseite</a>
+      <a class="legal__back" href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Zurück zur Startseite</a>
       <h1>Impressum</h1>
 
-      <!-- Diesen Kasten löschen, sobald alles ausgefüllt ist -->
+      <!-- Diesen Kasten verschwindet, sobald in einstellungen.json bei "rechtliches" geprueft auf true steht -->
       <div class="notice">
         <strong>Vorlage – bitte ausfüllen.</strong> Ersetze alles in [eckigen Klammern] durch deine echten Angaben und lösche danach diesen Kasten.
         Das ist eine Vorlage und keine Rechtsberatung. Ob du ein Impressum brauchst und welche Angaben nötig sind, hängt von deinem Fall ab.
@@ -51,11 +55,12 @@
       <p>Ich bin für die Inhalte dieser Seiten nach den allgemeinen Gesetzen verantwortlich. Wenn du einen Fehler oder eine Rechtsverletzung bemerkst, schreib mir bitte kurz. Ich korrigiere oder entferne den Inhalt dann so schnell wie möglich.</p>
 
       <h2>Haftung für Links</h2>
-      <p>Diese Seite enthält Links zu externen Seiten (z. B. LinkedIn). Auf deren Inhalte habe ich keinen Einfluss und prüfe sie nicht dauerhaft. Für die Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Wenn mir eine Rechtsverletzung bekannt wird, entferne ich den Link umgehend.</p>
+      <p>Diese Seite kann Links zu externen Seiten enthalten. Auf deren Inhalte habe ich keinen Einfluss und prüfe sie nicht dauerhaft. Für die Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Wenn mir eine Rechtsverletzung bekannt wird, entferne ich den Link umgehend.</p>
 
       <h2>Urheberrecht</h2>
       <p>Die Texte und Gestaltung dieser Seite stammen von mir. Wenn du etwas davon verwenden möchtest, frag mich bitte vorher.</p>
     </div>
+
   </main>
 
   <footer class="footer">
@@ -69,6 +74,8 @@
     </div>
   </footer>
 
+  <script type="application/json" id="js-texte">{"menuOpen":"Menü öffnen","menuClose":"Menü schließen","name":"Wie darf ich dich nennen?","email":"Bitte gib eine gültige E-Mail-Adresse ein.","message":"Erzähl mir kurz, worum es geht (mindestens 10 Zeichen).","sending":"Wird gesendet …","failed":"Das hat leider nicht geklappt. Bitte versuch es später noch einmal.","tooMany":"Das waren gerade viele Nachrichten. Bitte warte ein paar Minuten und versuch es dann erneut."}</script>
   <script src="script.js"></script>
+  
 </body>
 </html>
