@@ -11,6 +11,8 @@
 //  3. GitHub Pages zeigt die neue Version nach ein bis zwei Minuten an.
 //
 // Wichtig: Das Repository ist nur für die Seite gedacht. Bei jedem Hochladen wird sein Inhalt ersetzt.
+// Liegt dort Quellcode (server.js oder package.json), z. B. deine Sicherung, bricht das Programm ab
+// und lässt alles unberührt.
 
 'use strict';
 
@@ -51,6 +53,12 @@ const git = (args) => execFileSync('git', args, {
   env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GH_TOKEN: token }
 });
 
+const withKey = (args) => [
+  '-c', 'credential.helper=',
+  '-c', 'credential.helper=!f() { echo username=x-access-token; echo password=$GH_TOKEN; }; f',
+  ...args
+];
+
 try {
   git(['init', '-q', '-b', 'main']);
   git(['config', 'user.name', 'Adam J. O.']);
@@ -58,11 +66,17 @@ try {
   git(['add', '-A']);
   git(['commit', '-q', '-m', `Seite aktualisiert (${new Date().toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })})`]);
   git(['remote', 'add', 'origin', process.env.GITHUB_REMOTE_URL || `https://github.com/${repo}.git`]);
-  git([
-    '-c', 'credential.helper=',
-    '-c', 'credential.helper=!f() { echo username=x-access-token; echo password=$GH_TOKEN; }; f',
-    'push', '--force', '-q', 'origin', 'main'
-  ]);
+
+  // Schutz: Liegt im Ziel Quellcode (z. B. deine Sicherung), wird nichts überschrieben.
+  if (git(withKey(['ls-remote', 'origin', 'refs/heads/main'])).trim()) {
+    git(withKey(['fetch', '-q', '--depth', '1', 'origin', 'main']));
+    const topLevel = git(['ls-tree', '--name-only', 'FETCH_HEAD']).split('\n');
+    if (topLevel.includes('server.js') || topLevel.includes('package.json')) {
+      fail(`In "${repo}" liegt dein Quellcode (zum Beispiel server.js). Den überschreibe ich nicht, sonst wäre er weg.\n  Für die Live-Seite brauchst du ein eigenes, leeres Repository. Lege es bei GitHub an\n  und trage es ein mit:  npm run einrichten -- github neu`);
+    }
+  }
+
+  git(withKey(['push', '--force', '-q', 'origin', 'main']));
 } catch (error) {
   const text = String(error.stderr || error.message);
   if (/not found|repository .* not found/i.test(text)) fail(`GitHub findet das Repository "${repo}" nicht, oder dein Schlüssel hat dafür keine Rechte.\n  Prüfe den Namen (benutzername/repo) und ob der Schlüssel dieses Repository mit "Contents: Read and write" einschließt.`);
